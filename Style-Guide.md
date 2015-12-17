@@ -2,7 +2,9 @@ The following is the proposed style guide for converting from the draft GBFS spe
 
 * The entire document should be in one file called `gbfs.md`
 * Versioning will be done via git tags
-
+* Spaces should be used instead of tabs
+* JSON and code blocks should use 2 spaces for indentation
+* Markdown should use 4 spaces for indentation (for lists, etc)
 
 Original | Markdown
 ---------|----------
