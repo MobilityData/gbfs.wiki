@@ -2,7 +2,7 @@
 
 This is meant to be a list of major features.
 
-Please [✏️  edit this page](change) to add your vision, interest, and work.
+Please [✏️  edit this page](https://github.com/NABSA/gbfs/wiki/Roadmap/_edit) to add your vision, interest, and work.
 
 List of main point of contacts for the product roadmap:
 | Organization | Project owner |
