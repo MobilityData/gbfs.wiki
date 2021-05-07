@@ -34,7 +34,7 @@ Please get in touch with [@heidiguenin](https://github.com/heidiguenin), [@mplsm
 
 | 📅. | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
-| 2021 Q3 | MobilityData | Implementation of catalogue listing changes required for validator functionality and as requested by the GBFS community.|
+| 2021 Q3 | MobilityData | Implementation of catalogue listing changes.|
 | 2021 Q4 | MobilityData | Migration of datasets to wiki database.|
 | 2022 Q1 | MobilityData | Needs analysis for discoverability of private datasets.|
 | 2022 Q1 | MobilityData | Needs analysis for archived datasets.|
