@@ -70,7 +70,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 
 | 📅. | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
-| 2020 Q2 | MobilityData | [Needs assessment](https://github.com/NABSA/gbfs/issues/319) for vehicle types & accessories. |
+| 2021 Q2 | MobilityData | [Needs assessment](https://github.com/NABSA/gbfs/issues/319) for vehicle types & accessories. |
 | 2021 Q3 | MobilityData | Develop vehicle types & accessories proposal in issue.|
 | 2021 Q3 | MobilityData | Open pull request with proposed solution.|
 | 2021 Q4 | MobilityData | Call for vote.|
@@ -81,7 +81,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 
 | 📅. | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
-| 2020 Q2 | MobilityData | [Needs assessment](https://docs.google.com/document/d/1z7jmxAEZa2Lzz_h2mM25WdvSIC7lmwMpraKCsfBhaNg/edit?usp=sharing) for holds. |
+| 2021 Q2 | MobilityData | [Needs assessment](https://docs.google.com/document/d/1z7jmxAEZa2Lzz_h2mM25WdvSIC7lmwMpraKCsfBhaNg/edit?usp=sharing) for holds. |
 | 2021 Q3 | MobilityData | Develop holds proposal in issue.|
 | 2021 Q3 | MobilityData | Open pull request with proposed solution.|
 | 2021 Q4 | MobilityData | Call for vote.|
@@ -102,7 +102,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 
 | 📅. | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
-| 2020 Q2 | MobilityData | Needs assessment for vehicle drop-off restrictions. |
+| 2021 Q2 | MobilityData | Needs assessment for vehicle drop-off restrictions. |
 | 2021 Q3 | MobilityData | Develop holds proposal in issue.|
 | 2021 Q3 | MobilityData | Open pull request with proposed solution.|
 | 2021 Q4 | MobilityData | Call for vote.|
@@ -113,7 +113,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 
 | 📅. | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
-| 2020 Q2 | MobilityData | Needs assessment for station information. |
+| 2021 Q2 | MobilityData | Needs assessment for station information. |
 | 2021 Q3 | MobilityData | Develop holds proposal in issue.|
 | 2021 Q3 | MobilityData | Open pull request with proposed solution.|
 | 2021 Q4 | MobilityData | Call for vote.|
@@ -135,7 +135,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 
 | 📅. | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
-| 2020 Q2 | MobilityData | Needs assessment for authenticated GBFS. |
+| 2021 Q2 | MobilityData | Needs assessment for authenticated GBFS. |
 | 2021 Q3 | MobilityData | Develop authenticated GBFS proposal in issue.|
 | 2021 Q3 | MobilityData | Open pull request with proposed solution.|
 | 2021 Q4 | MobilityData | Call for vote.|
