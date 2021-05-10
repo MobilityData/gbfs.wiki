@@ -20,7 +20,7 @@ Please get in touch with [@heidiguenin](https://github.com/heidiguenin), [@mplsm
 - Need: Existing validators are not up-to-date with the most recent version. MobilityData is developing a canonical validator for versions 2.0 and later.
 - Feature: Identify gaps between JSON schema and validator, revise spec & catalogue listing, identify gaps between existing validators and current needs, develop first phase of validator.
 
-| 📅. | 👥 | 🛠️ |
+| 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2021 Q2 | MobilityData | Develop validator wishlist.|
 | 2021 Q2 | MobilityData | Identify needed specification or systems.csv changes.|
@@ -32,7 +32,7 @@ Please get in touch with [@heidiguenin](https://github.com/heidiguenin), [@mplsm
 - Need: The reliability and completeness of systems.csv needs improvement for it to provide value for data consumers.
 - Feature: Field additions/revisions needed for validator and/or requested by community, move/duplication to wiki database, discoverability of private data sets, availability of archived datasets.
 
-| 📅. | 👥 | 🛠️ |
+| 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2021 Q3 | MobilityData | Implementation of catalogue listing changes.|
 | 2021 Q4 | MobilityData | Migration of datasets to wiki database.|
@@ -44,7 +44,7 @@ Please get in touch with [@heidiguenin](https://github.com/heidiguenin), [@mplsm
 - Need: Consumers & regulatory bodies have requirements beyond pure compliance with the GBFS spec. Producers want to test validity against these, too.
 - Feature: Plan for future grading scheme.
 
-| 📅. | 👥 | 🛠️ |
+| 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2021 Q4 | MobilityData | Needs analysis for grading scheme.|
 | 2022 Q1 | MobilityData | Develop grading scheme roadmap.|
@@ -57,7 +57,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 - Need: A way to provide operating hours by station, move away from one-off hours representation to standard (OSM).
 - Feature: Improved representation of operating rules, removal of two existing GBFS endpoints.
 
-| 📅. | 👥 | 🛠️ |
+| 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2021 Q1 | MobilityData | Needs assessment for system/opening hours. |
 | 2021 Q2 | MobilityData | Develop opening/system hours proposal in [issue](https://github.com/NABSA/gbfs/issues/289).|
@@ -68,7 +68,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 - Need: A way to better represent the diverse shared mobility options available to travelers.
 - Feature: Improved representation of vehicle details and accessories.
 
-| 📅. | 👥 | 🛠️ |
+| 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2021 Q2 | MobilityData | [Needs assessment](https://github.com/NABSA/gbfs/issues/319) for vehicle types & accessories. |
 | 2021 Q3 | MobilityData | Develop vehicle types & accessories proposal in issue.|
@@ -79,7 +79,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 - Need: A way to represent how long of a 'hold' a traveler can put on a vehicle that is currently available. This is distinct from a vehicle reservation for the future.
 - Feature: Hold time added to the specification.
 
-| 📅. | 👥 | 🛠️ |
+| 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2021 Q2 | MobilityData | [Needs assessment](https://docs.google.com/document/d/1z7jmxAEZa2Lzz_h2mM25WdvSIC7lmwMpraKCsfBhaNg/edit?usp=sharing) for holds. |
 | 2021 Q3 | MobilityData | Develop holds proposal in issue.|
@@ -90,7 +90,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 - Need: A way to represent brand and vehicle icons and color schemes.
 - Feature: Additions to system_information and vehicle_information to represent brand & vehicle identities.
 
-| 📅. | 👥 | 🛠️ |
+| 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2021 Q2 | MobilityData | Develop icons & brand proposal in [issue](https://github.com/NABSA/gbfs/issues/317).|
 | 2021 Q3 | MobilityData | Open pull request with proposed solution.|
@@ -100,7 +100,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 - Need: A way to represent operating rules that require a shared vehicle to be dropped off at a specific location.
 - Feature: Ability to represent rules for free-floating, round-trip, station-based, and hybrid systems.
 
-| 📅. | 👥 | 🛠️ |
+| 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2021 Q2 | MobilityData | Needs assessment for vehicle drop-off restrictions. |
 | 2021 Q3 | MobilityData | Develop holds proposal in issue.|
@@ -111,7 +111,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 - Need: A way to represent more information about station characteristics and amenities.
 - Feature: Ability to represent information about stations, including if the station is a charging station, has a kiosk, etc.
 
-| 📅. | 👥 | 🛠️ |
+| 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2021 Q2 | MobilityData | Needs assessment for station information. |
 | 2021 Q3 | MobilityData | Develop holds proposal in issue.|
@@ -122,7 +122,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 - Need: A way to better represent carsharing availability. Currently, 'car' is a vehicle type, and the v2.2 update to pricing was informed by carsharing pricing. But more fields will be needed to represent more complete carsharing information.
 - Feature: Ability to represent carsharing vehicles, stations, and operating rules.
 
-| 📅. | 👥 | 🛠️ |
+| 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2020 Q2 | MobilityData | Needs assessment for carsharing. |
 | 2021 Q3 | MobilityData | Revise [carsharing proposal](https://github.com/NABSA/gbfs/pull/255) in issue.|
@@ -133,7 +133,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 - Need: Clear & consistent guidance for authenticated GBFS is needed to allow for both a stable id (via license plate or other field) and increasingly detailed vehicle information without requiring while maintaining non-sensitive information in public GBFS datasets.
 - Feature: Ability to represent carsharing vehicles, detailed information about all shared vehicles, stable vehicle id - in an authenticated manner. Balancing improved traveler information with traveler privacy.
 
-| 📅. | 👥 | 🛠️ |
+| 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2021 Q2 | MobilityData | Needs assessment for authenticated GBFS. |
 | 2021 Q3 | MobilityData | Develop authenticated GBFS proposal in issue.|
