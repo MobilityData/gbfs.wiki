@@ -124,7 +124,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
-| 2020 Q2 | MobilityData | Needs assessment for carsharing. |
+| 2021 Q2 | MobilityData | Needs assessment for carsharing. |
 | 2021 Q3 | MobilityData | Revise [carsharing proposal](https://github.com/NABSA/gbfs/pull/255) in issue.|
 | 2021 Q3 | MobilityData | Open pull request with proposed solution.|
 | 2021 Q4 | MobilityData | Call for vote.|
