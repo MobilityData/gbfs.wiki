@@ -59,7 +59,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 
 | 📅. | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
-| 2020 Q1 | MobilityData | Needs assessment for system/opening hours. |
+| 2021 Q1 | MobilityData | Needs assessment for system/opening hours. |
 | 2021 Q2 | MobilityData | Develop opening/system hours proposal in [issue](https://github.com/NABSA/gbfs/issues/289).|
 | 2021 Q3 | MobilityData | Open pull request with proposed solution.|
 | 2021 Q4 | MobilityData | Call for vote.|
