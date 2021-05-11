@@ -103,7 +103,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2021 Q2 | MobilityData | Needs assessment for vehicle drop-off restrictions. |
-| 2021 Q3 | MobilityData | Develop drop-ff restrictions proposal in issue.|
+| 2021 Q3 | MobilityData | Develop drop-off restrictions proposal in issue.|
 | 2021 Q3 | MobilityData | Open pull request with proposed solution.|
 | 2021 Q4 | MobilityData | Call for vote.|
 
