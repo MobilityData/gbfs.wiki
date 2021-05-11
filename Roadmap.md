@@ -107,14 +107,14 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | 2021 Q3 | MobilityData | Open pull request with proposed solution.|
 | 2021 Q4 | MobilityData | Call for vote.|
 
-### Station Information
+### Station Services and Amenities
 - Need: A way to represent more information about station characteristics and amenities.
 - Feature: Ability to represent information about stations, including if the station is a charging station, has a kiosk, etc.
 
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
-| 2021 Q2 | MobilityData | Needs assessment for station information. |
-| 2021 Q3 | MobilityData | Develop holds proposal in issue.|
+| 2021 Q2 | MobilityData | Needs assessment for station services. |
+| 2021 Q3 | MobilityData | Develop station services proposal in issue.|
 | 2021 Q3 | MobilityData | Open pull request with proposed solution.|
 | 2021 Q4 | MobilityData | Call for vote.|
 
