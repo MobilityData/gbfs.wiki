@@ -54,7 +54,7 @@ Please get in touch with [@heidiguenin](https://github.com/heidiguenin), [@mplsm
 Planned improvements to the GBFS specification. The schedule roughly follows the order of: Q2 needs assessment, Q3 proposal, and Q4 voting; this would be followed by Q1 implementation and documentation in the following year. We are testing this structure to simplify the release schedule and streamline the process for stakeholder review and governance. If you have thoughts on the schedule, we would love to hear them!
 
 ### Opening/System Hours
-- Need: A way to provide operating hours by station, move away from one-off hours representation to standard (OSM).
+- Need: A way to provide operating hours by station, move away from one-off hours representation to standard (OSM). See [Issue #289](https://github.com/NABSA/gbfs/issues/289).
 - Feature: Improved representation of operating rules, removal of two existing GBFS endpoints.
 
 | 📅 | 👥 | 🛠️ |
@@ -65,18 +65,18 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | 2021 Q4 | MobilityData | Call for vote.|
 
 ### Vehicle Types & Accessories
-- Need: A way to better represent the diverse shared mobility options available to travelers.
+- Need: A way to better represent the diverse shared mobility options available to travelers. See [Issue #319](https://github.com/NABSA/gbfs/issues/319).
 - Feature: Improved representation of vehicle details and accessories.
 
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
-| 2021 Q2 | MobilityData | [Needs assessment](https://github.com/NABSA/gbfs/issues/319) for vehicle types & accessories. |
+| 2021 Q2 | MobilityData | [Needs assessment](https://docs.google.com/document/d/1JT3Pz7UnicaYxoCQ9_SkRru3Iz68_GhobP6OLQnCxno/edit?usp=sharing) for vehicle types & accessories. |
 | 2021 Q3 | MobilityData | Develop vehicle types & accessories proposal in issue.|
 | 2021 Q3 | MobilityData | Open pull request with proposed solution.|
 | 2021 Q4 | MobilityData | Call for vote.|
 
 ### Vehicle Holds
-- Need: A way to represent how long of a 'hold' a traveler can put on a vehicle that is currently available. This is distinct from a vehicle reservation for the future.
+- Need: A way to represent how long of a 'hold' a traveler can put on a vehicle that is currently available. This is distinct from a vehicle reservation for the future. See [Issue #322](https://github.com/NABSA/gbfs/issues/322).
 - Feature: Hold time added to the specification.
 
 | 📅 | 👥 | 🛠️ |
@@ -87,7 +87,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | 2021 Q4 | MobilityData | Call for vote.|
 
 ### Icons & Brand Information
-- Need: A way to represent brand and vehicle icons and color schemes.
+- Need: A way to represent brand and vehicle icons and color schemes. See [Issue #317](https://github.com/NABSA/gbfs/issues/317).
 - Feature: Additions to system_information and vehicle_information to represent brand & vehicle identities.
 
 | 📅 | 👥 | 🛠️ |
@@ -97,18 +97,18 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | 2021 Q4 | MobilityData | Call for vote.|
 
 ### Vehicle Drop-Off Restrictions
-- Need: A way to represent operating rules that require a shared vehicle to be dropped off at a specific location.
+- Need: A way to represent operating rules that require a shared vehicle to be dropped off at a specific location. See [Issue #270](https://github.com/NABSA/gbfs/issues/270).
 - Feature: Ability to represent rules for free-floating, round-trip, station-based, and hybrid systems.
 
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
-| 2021 Q2 | MobilityData | Needs assessment for vehicle drop-off restrictions. |
+| 2021 Q2 | MobilityData | [Needs assessment](https://docs.google.com/document/d/1h3tonIpbxpgvidQsNVQVdzud3wjFdbVyXLr0ITh-qZ0/edit) for vehicle drop-off restrictions. |
 | 2021 Q3 | MobilityData | Develop drop-off restrictions proposal in issue.|
 | 2021 Q3 | MobilityData | Open pull request with proposed solution.|
 | 2021 Q4 | MobilityData | Call for vote.|
 
 ### Station Services and Amenities
-- Need: A way to represent more information about station characteristics and amenities.
+- Need: A way to represent more information about station characteristics and amenities. See [Issue #280](https://github.com/NABSA/gbfs/issues/280).
 - Feature: Ability to represent information about stations, including if the station is a charging station, has a kiosk, etc.
 
 | 📅 | 👥 | 🛠️ |
