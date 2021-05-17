@@ -10,7 +10,7 @@ List of main point of contacts for the product roadmap:
 | [MobilityData](https://github.com/MobilityData) | [@heidiguenin](https://github.com/heidiguenin) (product) |
 | Your organization here | |
 
-Please get in touch with [@heidiguenin](https://github.com/heidiguenin), [@mplsmitch](https://github.com/mplsmitch), or [@josee-sabourin](https://github.com/josee-sabourin) to coordinate contribution.
+Please get in touch with us at [sharedmobility@mobilitydata.org](mailto:sharedmobility@mobilitydata.org) to coordinate contribution.
 ***
 
 ## Tools
