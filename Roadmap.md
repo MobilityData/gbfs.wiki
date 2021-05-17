@@ -139,3 +139,14 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | 2021 Q3 | MobilityData | Develop authenticated GBFS proposal in issue.|
 | 2021 Q3 | MobilityData | Open pull request with proposed solution.|
 | 2021 Q4 | MobilityData | Call for vote.|
+
+### Translations
+- Need: Currently, the way translations are handled in GBFS is through multiple different language endpoints, which creates complexity and risk of conflict between information provided in the different files. See [Issue #262](https://github.com/NABSA/gbfs/issues/262)
+- Feature: Ability to represent human-readable fields in different languages more easily.
+
+| 📅 | 👥 | 🛠️ |
+| ------------- | ------------- | ------------- |
+| 2021 Q4 | MobilityData | Needs assessment for translations. |
+| 2022 Q1 | MobilityData | Develop proposal in issue.|
+| 2022 TBD | MobilityData | Open pull request with proposed solution.|
+| 2022 TBD | MobilityData | Call for vote.|
