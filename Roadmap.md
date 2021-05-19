@@ -113,7 +113,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
-| 2021 Q2 | MobilityData | Needs assessment for station services. |
+| 2021 Q2 | MobilityData | [Needs assessment](http://bit.ly/GBFS-Station-Services) for station services. |
 | 2021 Q3 | MobilityData | Develop station services proposal in issue.|
 | 2021 Q3 | MobilityData | Open pull request with proposed solution.|
 | 2021 Q4 | MobilityData | Call for vote.|
