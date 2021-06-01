@@ -61,7 +61,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | ------------- | ------------- | ------------- |
 | 2021 Q1 | MobilityData | Needs assessment for system/opening hours. |
 | 2021 Q2 | MobilityData | Develop opening/system hours proposal in [issue](https://github.com/NABSA/gbfs/issues/289).|
-| 2021 Q2 | MobilityData | Open pull request with proposed solution.|
+| 2021 Q2 | MobilityData | Open [pull request with proposed solution](https://github.com/NABSA/gbfs/pull/328).|
 | 2021 Q3 | MobilityData | Call for vote.|
 
 ### Vehicle Types & Accessories
@@ -104,7 +104,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | ------------- | ------------- | ------------- |
 | 2021 Q2 | MobilityData | [Needs assessment](http://bit.ly/GBFS-drop-offs) for vehicle drop-off restrictions. |
 | 2021 Q2 | MobilityData | Develop drop-off restrictions proposal in issue.|
-| 2021 Q3 | MobilityData | Open pull request with proposed solution.|
+| 2021 Q2 | MobilityData | Open [pull request with proposed solution](https://github.com/NABSA/gbfs/pull/329).|
 | 2021 Q3 | MobilityData | Call for vote.|
 
 ### Station Services and Amenities
