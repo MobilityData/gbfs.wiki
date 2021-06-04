@@ -93,7 +93,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2021 Q2 | MobilityData | Develop icons & brand proposal in [issue](https://github.com/NABSA/gbfs/issues/317).|
-| 2021 Q3 | MobilityData | Open pull request with proposed solution.|
+| 2021 Q3 | MobilityData | Open [pull request with proposed solution](https://github.com/NABSA/gbfs/pull/330).|
 | 2021 Q4 | MobilityData | Call for vote.|
 
 ### Vehicle Drop-Off Restrictions
