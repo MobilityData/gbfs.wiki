@@ -153,7 +153,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 
 ### v3.0 Clean-up
 - Need: There are several small improvements and clarifications to the specification, many of which are breaking. These will be proposed and voted on for inclusion in v3.0.
-- Feature: Transitioning some 'should's to 'must's (including the rotation of ids within deeplinks, removing ambiguity from `phone_number` and `price`, adding a field for a link to terms and conditions, changing 'bike' to 'vehicle' throughout the specification, and removing `bike_id` altogether from public feeds.
+- Feature: Transitioning some 'should's to 'must's (including the , removing ambiguity from `phone_number` and `price`, adding a field for a , changing 'bike' to 'vehicle' throughout the specification, and removing `bike_id` altogether from public feeds.
 
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
@@ -186,7 +186,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 
 ### Wiki Updates
 - Need: With increasing adoption of GBFS and momentum around improvement and clarification of the specification, there is an increasing need for training and resources. 
-- Feature: The GBFS wiki will be updated to include: a calendar of GBFS trainings and workshops, a list of release candidate fields and files for which MobilityData is seeking implementers, examples of how the data in different GBFS fields and files are used and presented to travelers, GBFS' relation to other specifications (including MDS, CDS-M, TOMP-API, NeTEx, and SIRI), a style guide for the specification.
+- Feature: The GBFS wiki will be updated to include: a calendar of GBFS trainings and workshops, a list of release candidate fields and files for which MobilityData is seeking implementers, examples of how the data in different GBFS fields and files are used and presented to travelers, GBFS' relation to other specifications (including [MDS](https://github.com/openmobilityfoundation/mobility-data-specification), [CDS-M](https://github.com/TOMP-WG/CDS-M), [TOMP-API](https://github.com/TOMP-WG/TOMP-API), [NeTEx](https://github.com/NeTEx-CEN/NeTEx), and [SIRI](https://github.com/SIRI-CEN/SIRI)), and a style guide for the specification.
 
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
