@@ -153,7 +153,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 
 ### v3.0 Clean-up
 - Need: There are several small improvements and clarifications to the specification, many of which are breaking. These will be proposed and voted on for inclusion in v3.0.
-- Feature: Transitioning some 'should's to 'must's (including the , removing ambiguity from `phone_number` and `price`, adding a field for a , changing 'bike' to 'vehicle' throughout the specification, and removing `bike_id` altogether from public feeds.
+- Feature: Transitioning some 'should's to 'must's (including requiring [rotation of the vehicle identifier in deeplinks](https://github.com/NABSA/gbfs/pull/247), all files MUST be valid JSON, all data MUST be UTF-8 encoded, line breaks MUST be represented by unix newline characters only (\n), and all endpoints must use https), removing ambiguity from `phone_number` and `price`, adding a field for a , changing 'bike' to 'vehicle' throughout the specification, and removing `bike_id` altogether from public feeds.
 
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
