@@ -71,7 +71,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2021 Q2 | MobilityData | [Needs assessment](https://bit.ly/vehicle-types-needs) for vehicle types & accessories. |
-| 2021 Q3 | MobilityData | Develop vehicle types & accessories proposal in issue.|
+| 2021 Q3 | MobilityData | Develop vehicle types & accessories proposal in [issue](https://github.com/NABSA/gbfs/issues/319).|
 | 2021 Q3 | MobilityData | Open pull request with proposed solution.|
 | 2021 Q4 | MobilityData | Call for vote.|
 
@@ -103,7 +103,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2021 Q2 | MobilityData | [Needs assessment](http://bit.ly/GBFS-drop-offs) for vehicle drop-off restrictions. |
-| 2021 Q2 | MobilityData | Develop drop-off restrictions proposal in issue.|
+| 2021 Q2 | MobilityData | Develop drop-off restrictions proposal in [issue](https://github.com/NABSA/gbfs/issues/270).|
 | 2021 Q2 | MobilityData | Open [pull request with proposed solution](https://github.com/NABSA/gbfs/pull/329).|
 | 2021 Q3 | MobilityData | Call for vote.|
 
@@ -114,7 +114,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2021 Q2 | MobilityData | [Needs assessment](http://bit.ly/GBFS-Station-Services) for station services. |
-| 2021 Q3 | MobilityData | Develop station services proposal in issue.|
+| 2021 Q3 | MobilityData | Develop station services proposal in [issue](https://github.com/NABSA/gbfs/issues/326).|
 | 2021 Q3 | MobilityData | Open pull request with proposed solution.|
 | 2021 Q4 | MobilityData | Call for vote.|
 
