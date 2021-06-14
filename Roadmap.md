@@ -30,7 +30,7 @@ Please get in touch with us at [sharedmobility@mobilitydata.org](mailto:sharedmo
 
 ### GBFS Dataset Catalogue
 - Need: The reliability and completeness of systems.csv needs improvement for it to provide value for data consumers.
-- Feature: Field additions/revisions needed for validator and/or requested by community, move/duplication to wiki database, discoverability of private data sets, availability of archived datasets.
+- Feature: Field additions/revisions needed for validator and/or requested by community (see Issues [#306](https://github.com/NABSA/gbfs/issues/306) and [#309](https://github.com/NABSA/gbfs/issues/309)), move/duplication to wiki database, discoverability of private data sets, availability of archived datasets.
 
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
@@ -84,7 +84,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | 2021 Q2 | MobilityData | [Needs assessment](http://bit.ly/GBFS-holds) for holds. |
 | 2021 Q3 | MobilityData | Develop holds proposal in issue.|
 | 2021 Q3 | MobilityData | Open pull request with proposed solution.|
-| 2021 Q4 | MobilityData | Call for vote.|
+| 2021 Q3 | MobilityData | Call for vote.|
 
 ### Icons & Brand Information
 - Need: A way to represent brand and vehicle icons and color schemes. See [Issue #317](https://github.com/NABSA/gbfs/issues/317).
@@ -150,3 +150,57 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | 2022 Q1 | MobilityData | Develop proposal in issue.|
 | 2022 TBD | MobilityData | Open pull request with proposed solution.|
 | 2022 TBD | MobilityData | Call for vote.|
+
+### v3.0 Clean-up
+- Need: There are several small improvements and clarifications to the specification, many of which are breaking. These will be proposed and voted on for inclusion in v3.0.
+- Feature: Transitioning some 'should's to 'must's (including the rotation of ids within deeplinks, removing ambiguity from `phone_number` and `price`, adding a field for a link to terms and conditions, changing 'bike' to 'vehicle' throughout the specification, and removing `bike_id` altogether from public feeds.
+
+| 📅 | 👥 | 🛠️ |
+| ------------- | ------------- | ------------- |
+| 2021 Q3 | MobilityData | Develop or re-introduce relevant proposals.|
+| 2021 Q3 | MobilityData | Call for vote.|
+
+## Governance
+
+
+### GBFS Name Change
+- Need: As GBFS has expanded to include more types of shared mobility, 'bikeshare' in the name has led to some confusion among existing and potential GBFS producers and consumers.
+- Feature: Revised name for GBFS that maintains the same initials for consistency but is more inclusive. This change does not require a vote and will be determined by MobilityData & NABSA.
+
+| 📅 | 👥 | 🛠️ |
+| ------------- | ------------- | ------------- |
+| 2021 Q3 | MobilityData | Share name proposal in an issue.|
+| 2021 Q4 | MobilityData | Implement name change.|
+
+### Designated Support Branch
+- Need: GBFS governance calls for the community to vote on a longterm support branch, or [LTS](https://github.com/NABSA/gbfs/blob/master/README.md#version-release-cycles). 
+- Feature: LTS branch that producers and consumers can refer to in developing policy and planning GBFS version support.
+
+| 📅 | 👥 | 🛠️ |
+| ------------- | ------------- | ------------- |
+| 2021 Q3 | MobilityData | Develop proposal.|
+| 2021 Q3 | MobilityData | Call for vote. |
+
+## Training & Resources
+
+
+### Wiki Updates
+- Need: With increasing adoption of GBFS and momentum around improvement and clarification of the specification, there is an increasing need for training and resources. 
+- Feature: The GBFS wiki will be updated to include: a calendar of GBFS trainings and workshops, a list of release candidate fields and files for which MobilityData is seeking implementers, examples of how the data in different GBFS fields and files are used and presented to travelers, GBFS' relation to other specifications (including MDS, CDS-M, TOMP-API, NeTEx, and SIRI), a style guide for the specification.
+
+| 📅 | 👥 | 🛠️ |
+| ------------- | ------------- | ------------- |
+| 2021 Q3 | MobilityData | Wiki improvements drafted for community input.|
+
+### GBFS Guides
+- Need: GBFS Stakeholders have requested audience-specific guidance related to various parts of the GBFS lifecycle (for example, requiring GBFS in policy or understanding the benefits of GBFS).
+- Feature: MobilityData, in addition to ad-hoc articles to support understanding of new features, will create audience-specific documents to support the adoption of GBFS and to help improve the quality of GBFS data.
+
+| 📅 | 👥 | 🛠️ |
+| ------------- | ------------- | ------------- |
+| 2021 Q2 | MobilityData | Guide for cities in the Americas on requiring GBFS (available in English, Spanish, and Portuguese).|
+| 2021 Q3 | MobilityData | Guide for cities in Europe on requiring GBFS (available in at least English, Spanish, Portuguese, and French).|
+| 2021 Q4 | MobilityData | Comprehensive GBFS guide for European shared mobility operators.|
+| 2021 Q4 | MobilityData | Comprehensive GBFS guide for shared mobility operators in the Americas.|
+
+
