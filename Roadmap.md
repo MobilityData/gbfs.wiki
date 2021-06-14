@@ -82,8 +82,8 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2021 Q2 | MobilityData | [Needs assessment](http://bit.ly/GBFS-holds) for holds. |
-| 2021 Q3 | MobilityData | Develop holds proposal in issue.|
-| 2021 Q3 | MobilityData | Open pull request with proposed solution.|
+| 2021 Q3 | MobilityData | Develop holds proposal in [issue](https://github.com/NABSA/gbfs/issues/322).|
+| 2021 Q3 | MobilityData | Open [pull request with proposed solution](https://github.com/NABSA/gbfs/pull/331).|
 | 2021 Q3 | MobilityData | Call for vote.|
 
 ### Icons & Brand Information
