@@ -34,7 +34,7 @@ Please get in touch with us at [sharedmobility@mobilitydata.org](mailto:sharedmo
 
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
-| 2021 Q3 | MobilityData | Implementation of catalogue listing changes.|
+| 2021 Q4 | MobilityData | Implementation of catalogue listing changes.|
 | 2021 Q4 | MobilityData | Migration of datasets to wiki database.|
 | 2022 Q1 | MobilityData | Needs analysis for discoverability of private datasets.|
 | 2022 Q1 | MobilityData | Needs analysis for archived datasets.|
@@ -94,7 +94,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | ------------- | ------------- | ------------- |
 | 2021 Q2 | MobilityData | Develop icons & brand proposal in [issue](https://github.com/NABSA/gbfs/issues/317).|
 | 2021 Q3 | MobilityData | Open [pull request with proposed solution](https://github.com/NABSA/gbfs/pull/330).|
-| 2021 Q4 | MobilityData | Call for vote.|
+| 2021 Q3 | MobilityData | Call for vote.|
 
 ### Vehicle Drop-Off Restrictions
 - Need: A way to represent operating rules that require a shared vehicle to be dropped off at a specific location. See [Issue #270](https://github.com/NABSA/gbfs/issues/270). The solution for vehicle drop-off restrictions is connected to carsharing, so the vote will be opened earlier than most other changes.
@@ -115,8 +115,8 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | ------------- | ------------- | ------------- |
 | 2021 Q2 | MobilityData | [Needs assessment](http://bit.ly/GBFS-Station-Services) for station services. |
 | 2021 Q3 | MobilityData | Develop station services proposal in [issue](https://github.com/NABSA/gbfs/issues/326).|
-| 2021 Q3 | MobilityData | Open pull request with proposed solution.|
-| 2021 Q4 | MobilityData | Call for vote.|
+| 2021 Q3 | MobilityData | Open [pull request with proposed solution](https://github.com/NABSA/gbfs/pull/340).|
+| 2021 Q3 | MobilityData | Call for vote.|
 
 ### Carsharing Extension
 - Need: A way to better represent carsharing availability. Currently, 'car' is a vehicle type, and the v2.2 update to pricing was informed by carsharing pricing. But more fields will be needed to represent more complete carsharing information.
@@ -124,9 +124,9 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
-| 2021 Q2 | MobilityData | Needs assessment for carsharing. |
-| 2021 Q3 | MobilityData | Revise [carsharing proposal](https://github.com/NABSA/gbfs/pull/255) in issue.|
-| 2021 Q3 | MobilityData | Open pull request with proposed solution.|
+| 2021 Q2 | MobilityData | [Needs assessment](https://docs.google.com/document/d/1hYb24T1mEhUJWPpB3E8KTps8jB38C28A2kTqZzUHFfc/edit) for carsharing. |
+| 2021 Q3 | MobilityData | Revise [initial carsharing approach](https://github.com/NABSA/gbfs/pull/255) in issue.|
+| 2021 Q3 | Transpourt.data.gouv | Open [pull request with proposed solution](https://github.com/NABSA/gbfs/pull/350).|
 | 2021 Q4 | MobilityData | Call for vote.|
 
 ### Authenticated GBFS
@@ -135,10 +135,10 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
-| 2021 Q2 | MobilityData | Needs assessment for authenticated GBFS. |
-| 2021 Q3 | MobilityData | Develop authenticated GBFS proposal in issue.|
-| 2021 Q3 | MobilityData | Open pull request with proposed solution.|
-| 2021 Q4 | MobilityData | Call for vote.|
+| 2021 Q3 | MobilityData | [Needs assessment for authenticated GBFS](https://github.com/NABSA/gbfs/issues/346). |
+| 2021 Q4 | MobilityData | Develop authenticated GBFS proposal in issue.|
+| 2022 Q1 | MobilityData | Open pull request with proposed solution.|
+| 2021 Q1 | MobilityData | Call for vote.|
 
 ### Translations
 - Need: Currently, the way translations are handled in GBFS is through multiple different language endpoints, which creates complexity and risk of conflict between information provided in the different files. See [Issue #262](https://github.com/NABSA/gbfs/issues/262)
@@ -153,11 +153,11 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 
 ### v3.0 Clean-up
 - Need: There are several small improvements and clarifications to the specification, many of which are breaking. These will be proposed and voted on for inclusion in v3.0.
-- Feature: Transitioning some 'should's to 'must's (including requiring [rotation of the vehicle identifier in deeplinks](https://github.com/NABSA/gbfs/pull/247), all files MUST be valid JSON, all data MUST be UTF-8 encoded, line breaks MUST be represented by unix newline characters only (\n), and all endpoints must use https), removing ambiguity from `phone_number` and `price`, adding a field for a , changing 'bike' to 'vehicle' throughout the specification, and removing `bike_id` altogether from public feeds.
+- Feature: Transition some 'should's to 'must's (including: all files MUST be valid JSON, all data MUST be UTF-8 encoded, line breaks MUST be represented by unix newline characters only (\n), and all endpoints must use https), require rotation of the vehicle identifier in deeplinks, remove ambiguity from `phone_number` and `price`, change 'bike' to 'vehicle' throughout the specification, and remove `bike_id` altogether from public feeds.
 
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
-| 2021 Q3 | MobilityData | Develop or re-introduce relevant proposals.|
+| 2021 Q3 | MobilityData | Develop relevant proposals: [remove price ambiguity](https://github.com/NABSA/gbfs/pull/352), [add phone number to field types](https://github.com/NABSA/gbfs/pull/351), and [rotate deeplink identifier](https://github.com/NABSA/gbfs/pull/247).|
 | 2021 Q3 | MobilityData | Call for vote.|
 
 ## Governance
