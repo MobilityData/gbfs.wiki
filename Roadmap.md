@@ -7,8 +7,9 @@ Please [✏️  edit this page](https://github.com/NABSA/gbfs/wiki/Roadmap/_edit
 List of main point of contacts for the product roadmap:
 | Organization | Project owner |
 | ------------- | ------------- |
-| [MobilityData](https://github.com/MobilityData) | [@heidiguenin](https://github.com/heidiguenin) (product) |
-| Your organization here | |
+| [MobilityData](https://github.com/MobilityData) | [@heidiguenin](https://github.com/heidiguenin)|
+| [Transport.data.gouv.fr](https://transport.data.gouv.fr/) | [@fchaubouis](https://github.com/fchabouis)|
+| [Fluctuo](https://fluctuo.com/) | [@pierrickp](https://github.com/PierrickP)|
 
 Please get in touch with us at [sharedmobility@mobilitydata.org](mailto:sharedmobility@mobilitydata.org) to coordinate contribution.
 ***
@@ -25,7 +26,7 @@ Please get in touch with us at [sharedmobility@mobilitydata.org](mailto:sharedmo
 | 2021 Q2 | MobilityData | Develop validator wishlist.|
 | 2021 Q2 | MobilityData | Identify needed specification or systems.csv changes.|
 | 2021 Q2 | MobilityData | Develop validator roadmap.|
-| 2021 Q3 | MobilityData | Release v1.0.|
+| 2021 Q3 | MobilityData & Fluctuo | Release v1.0.|
 
 
 ### GBFS Dataset Catalogue
@@ -126,7 +127,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | ------------- | ------------- | ------------- |
 | 2021 Q2 | MobilityData | [Needs assessment](https://docs.google.com/document/d/1hYb24T1mEhUJWPpB3E8KTps8jB38C28A2kTqZzUHFfc/edit) for carsharing. |
 | 2021 Q3 | MobilityData | Revise [initial carsharing approach](https://github.com/NABSA/gbfs/pull/255) in issue.|
-| 2021 Q3 | Transpourt.data.gouv | Open [pull request with proposed solution](https://github.com/NABSA/gbfs/pull/350).|
+| 2021 Q3 | Transport.data.gouv.fr | Open [pull request with proposed solution](https://github.com/NABSA/gbfs/pull/350).|
 | 2021 Q4 | MobilityData | Call for vote.|
 
 ### Authenticated GBFS
