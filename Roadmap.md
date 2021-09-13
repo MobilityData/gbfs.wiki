@@ -73,10 +73,10 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | ------------- | ------------- | ------------- |
 | 2021 Q2 | MobilityData | [Needs assessment](https://bit.ly/vehicle-types-needs) for vehicle types & accessories. |
 | 2021 Q3 | MobilityData | Develop vehicle types & accessories proposal in [issue](https://github.com/NABSA/gbfs/issues/319).|
-| 2021 Q3 | MobilityData | Open pull request with proposed solution.|
+| 2021 Q3 | MobilityData | Open [pull request with proposed solution](https://github.com/NABSA/gbfs/pull/370).|
 | 2021 Q4 | MobilityData | Call for vote.|
 
-### Vehicle Holds
+### Vehicle Holds (added in [v2.3-RC](https://github.com/NABSA/gbfs/releases/tag/v2.3-RC))
 - Need: A way to represent how long of a 'hold' a traveler can put on a vehicle that is currently available. This is distinct from a vehicle reservation for the future. See [Issue #322](https://github.com/NABSA/gbfs/issues/322).
 - Feature: Hold time added to the specification.
 
@@ -87,7 +87,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | 2021 Q3 | MobilityData | Open [pull request with proposed solution](https://github.com/NABSA/gbfs/pull/331).|
 | 2021 Q3 | MobilityData | Call for vote.|
 
-### Icons & Brand Information
+### Icons & Brand Information (added in [v2.3-RC](https://github.com/NABSA/gbfs/releases/tag/v2.3-RC))
 - Need: A way to represent brand and vehicle icons and color schemes. See [Issue #317](https://github.com/NABSA/gbfs/issues/317).
 - Feature: Additions to system_information and vehicle_information to represent brand & vehicle identities.
 
@@ -97,7 +97,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | 2021 Q3 | MobilityData | Open [pull request with proposed solution](https://github.com/NABSA/gbfs/pull/330).|
 | 2021 Q3 | MobilityData | Call for vote.|
 
-### Vehicle Drop-Off Restrictions
+### Vehicle Drop-Off Restrictions (added in [v2.3-RC](https://github.com/NABSA/gbfs/releases/tag/v2.3-RC))
 - Need: A way to represent operating rules that require a shared vehicle to be dropped off at a specific location. See [Issue #270](https://github.com/NABSA/gbfs/issues/270). The solution for vehicle drop-off restrictions is connected to carsharing, so the vote will be opened earlier than most other changes.
 - Feature: Ability to represent rules for free-floating, round-trip, station-based, and hybrid systems.
 
@@ -108,7 +108,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | 2021 Q2 | MobilityData | Open [pull request with proposed solution](https://github.com/NABSA/gbfs/pull/329).|
 | 2021 Q3 | MobilityData | Call for vote.|
 
-### Station Services and Amenities
+### Station Services and Amenities (added in [v2.3-RC](https://github.com/NABSA/gbfs/releases/tag/v2.3-RC))
 - Need: A way to represent more information about station characteristics and amenities. See [Issue #280](https://github.com/NABSA/gbfs/issues/280).
 - Feature: Ability to represent information about stations, including if the station is a charging station, has a kiosk, etc.
 
