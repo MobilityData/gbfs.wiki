@@ -55,7 +55,7 @@ Please get in touch with us at [sharedmobility@mobilitydata.org](mailto:sharedmo
 Planned improvements to the GBFS specification. The schedule roughly follows the order of: Q2 needs assessment, Q3 proposal, and Q4 voting; this would be followed by Q1 implementation and documentation in the following year. We are testing this structure to simplify the release schedule and streamline the process for stakeholder review and governance. If you have thoughts on the schedule, we would love to hear them!
 
 ### Opening/System Hours
-- Need: A way to provide operating hours by station, move away from one-off hours representation to standard (OSM). See [Issue #289](https://github.com/NABSA/gbfs/issues/289). The solution for vehicle holds is connected to this change, so the vote will be opened earlier than most other changes.
+- Need: A way to provide operating hours by station, move away from one-off hours representation to standard (OSM). See [Issue #289](https://github.com/NABSA/gbfs/issues/289). 
 - Feature: Improved representation of operating rules, removal of two existing GBFS endpoints.
 
 | 📅 | 👥 | 🛠️ |
