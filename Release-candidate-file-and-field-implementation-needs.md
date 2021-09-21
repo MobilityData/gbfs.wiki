@@ -29,8 +29,10 @@ List of main point of contacts for the product roadmap:
 |[Add pricing plans to vehicle types](https://github.com/NABSA/gbfs/pull/335) |Your organization here? | | |
 |[Fields for terms and privacy policy](https://github.com/NABSA/gbfs/pull/336) |[Nextbike](https://www.nextbike.net/)|[@nbdh](https://github.com/nbdh) | [Nextbike noted](https://github.com/NABSA/gbfs/pull/336#issuecomment-906403287) that they will add the fields to their feeds.|
 |[Fields for terms and privacy policy](https://github.com/NABSA/gbfs/pull/336) | [BCycle]()|[@cait32](https://github.com/cait32) | [BCycle noted](https://github.com/NABSA/gbfs/pull/336#issuecomment-910447586) they will the field to their feeds.|
-|[Fields for terms and privacy policy](https://github.com/NABSA/gbfs/pull/336) | [Spin](https://www.spin.app/)|[@ncancelliere](https://github.com/ncancelliere) | [Spin noted](https://github.com/NABSA/gbfs/pull/336#issuecomment-910477560) they will likely add the field to their feeds.|
+|[Fields for terms and privacy policy](https://github.com/NABSA/gbfs/pull/336) | [Spin](https://www.spin.app/)|[@ncancelliere](https://github.com/ncancelliere) | [Spin noted](https://github.com/NABSA/gbfs/pull/336#issuecomment-910477560) they will likely add the fields to their feeds.|
 |[Fields for terms and privacy policy](https://github.com/NABSA/gbfs/pull/336) | [Superpedestrian](https://www.superpedestrian.com/)|[@ezmckinn](https://github.com/ezmckinn) |[Superpedestrian noted](https://github.com/NABSA/gbfs/pull/336#issuecomment-910842590) that they will add the fields to their feeds. |
 |[Fields for terms and privacy policy](https://github.com/NABSA/gbfs/pull/336) | [Dott](https://ridedott.com/)|[@viestat](https://github.com/viestat) | [Dott noted](https://github.com/NABSA/gbfs/pull/336#issuecomment-907262365) they could implement in the future.|
 |[Fields for terms and privacy policy](https://github.com/NABSA/gbfs/pull/336) | Your organization here?| | |
+|[Designate stations that support vehicle charging](https://github.com/NABSA/gbfs/pull/340) |[Nextbike](https://www.nextbike.net/)|[@nbdh](https://github.com/nbdh) | [Nextbike noted](https://github.com/NABSA/gbfs/pull/340#issuecomment-906432077) that they will add the field to their feeds.|
+|[Designate stations that support vehicle charging](https://github.com/NABSA/gbfs/pull/340) | Your organization here?| | | 
 
