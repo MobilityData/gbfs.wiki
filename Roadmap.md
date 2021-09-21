@@ -187,7 +187,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 
 ### Wiki Updates
 - Need: With increasing adoption of GBFS and momentum around improvement and clarification of the specification, there is an increasing need for training and resources. 
-- Feature: The GBFS wiki will be updated to include: a calendar of GBFS trainings and workshops, a list of release candidate fields and files for which MobilityData is seeking implementers, examples of how the data in different GBFS fields and files are used and presented to travelers, GBFS' relation to other specifications (including [MDS](https://github.com/openmobilityfoundation/mobility-data-specification), [CDS-M](https://github.com/TOMP-WG/CDS-M), [TOMP-API](https://github.com/TOMP-WG/TOMP-API), [NeTEx](https://github.com/NeTEx-CEN/NeTEx), and [SIRI](https://github.com/SIRI-CEN/SIRI)), and a style guide for the specification.
+- Feature: The GBFS wiki will be updated to include: a calendar of GBFS trainings and workshops, a [list of release candidate fields and files for which MobilityData is seeking implementers](https://github.com/NABSA/gbfs/wiki/Release-candidate-file-and-field-implementation-needs), examples of how the data in different GBFS fields and files are used and presented to travelers, GBFS' relation to other specifications (including [MDS](https://github.com/openmobilityfoundation/mobility-data-specification), [CDS-M](https://github.com/TOMP-WG/CDS-M), [TOMP-API](https://github.com/TOMP-WG/TOMP-API), [NeTEx](https://github.com/NeTEx-CEN/NeTEx), and [SIRI](https://github.com/SIRI-CEN/SIRI)), and a style guide for the specification.
 
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
@@ -199,9 +199,8 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
-| 2021 Q2 | MobilityData | Guide for cities in the Americas on requiring GBFS (available in English, Spanish, and Portuguese).|
-| 2021 Q3 | MobilityData | Guide for cities in Europe on requiring GBFS (available in at least English, Spanish, Portuguese, and French).|
-| 2021 Q4 | MobilityData | Comprehensive GBFS guide for European shared mobility operators.|
-| 2021 Q4 | MobilityData | Comprehensive GBFS guide for shared mobility operators in the Americas.|
+| 2021 Q2 | MobilityData | Guide for cities in the Americas on requiring GBFS (available in [English](https://bit.ly/gbfs-data-policy-guide-en), [Spanish](https://bit.ly/gbfa-data-policy-guide-sp), and [Portuguese](https://bit.ly/gbfs-data-policy-guide-pt)).|
+| 2021 Q3 | MobilityData | Guide for cities in Europe on requiring GBFS (available in at least [English](https://bit.ly/gbfs-data-policy-guide-eur-en), [Spanish](https://bit.ly/gbfs-data-policy-guide-eur-es), [Portuguese](https://bit.ly/gbfs-data-policy-guide-eur-pt), and [French](https://bit.ly/gbfs-data-policy-guide-eur-fr)).|
+| 2021 Q4 | MobilityData | GBFS implementation guide for shared mobility operators.|
 
 
