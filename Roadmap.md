@@ -26,7 +26,7 @@ Please get in touch with us at [sharedmobility@mobilitydata.org](mailto:sharedmo
 | 2021 Q2 | MobilityData | Develop validator wishlist.|
 | 2021 Q2 | MobilityData | Identify needed specification or systems.csv changes.|
 | 2021 Q2 | MobilityData | Develop validator roadmap.|
-| 2021 Q3 | MobilityData & Fluctuo | Release v1.0.|
+| 2021 Q3 | MobilityData & Fluctuo | [Release v1.0](https://github.com/MobilityData/gbfs-validator).|
 
 
 ### GBFS Dataset Catalogue
