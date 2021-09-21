@@ -24,3 +24,6 @@ List of main point of contacts for the product roadmap:
 | [Vehicle icons and brand information](https://github.com/NABSA/gbfs/pull/330) | Your organization here? | | |
 |[Reserve time for vehicle types](https://github.com/NABSA/gbfs/pull/331)| [Nextbike](https://www.nextbike.net/)|[@nbdh](https://github.com/nbdh) | [Nextbike noted](https://github.com/NABSA/gbfs/pull/331#issuecomment-906411430) that they will likely implement the change while implementing `vehicle_types.json`.|
 |[Reserve time for vehicle types](https://github.com/NABSA/gbfs/pull/331)| Your organization here?| | |
+|[Add pricing plans to vehicle types](https://github.com/NABSA/gbfs/pull/335) |[Google](https://developers.google.com/maps/) |[@kanagy](https://github.com/kanagy) |[Google noted](https://github.com/NABSA/gbfs/pull/335#issuecomment-904194484) they will implement it for docked systems where `free_bike_status.json` is otherwise unnecessary.|
+|[Add pricing plans to vehicle types](https://github.com/NABSA/gbfs/pull/335) |[Entur](https://entur.no/)|[@testower](https://github.com/testower) | [Entur noted](https://github.com/NABSA/gbfs/pull/335#issuecomment-904501614) they will implement in their aggregation services.|
+|[Add pricing plans to vehicle types](https://github.com/NABSA/gbfs/pull/335) |Your organization here? | | |
