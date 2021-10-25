@@ -94,6 +94,17 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | 2022 Q1 | MobilityData | Open pull request with proposed solution.|
 | 2022 Q2 | MobilityData | Call for vote.|
 
+### Geofencing clarification and improvement
+- Need: Spec wording and supportive documentation for geofencing are insufficient for producers and consumers to implement the file with confidence. Rules related to parking, service areas, pricing, and other business rules cannot be adequately represented.
+- Feature: Improved documentation, new fields in the geofencing file, and changes to how rules are represented.
+
+| 📅 | 👥 | 🛠️ |
+| ------------- | ------------- | ------------- |
+| 2021 Q4 | MobilityData | Needs assessment for geofencing improvements endpoint.|
+| 2022 Q1 | MobilityData | Develop proposal(s) in issue(s).|
+| 2022 Q1 | MobilityData | Open pull request with proposed solution.|
+| 2022 Q2 | MobilityData | Call for vote.|
+
 ### v3.0 Clean-up
 - Need: There are several small improvements and clarifications to the specification, many of which are breaking. These will be proposed and voted on for inclusion in v3.0.
 - Feature: Transition some 'should's to 'must's (including: all files MUST be valid JSON, all data MUST be UTF-8 encoded, line breaks MUST be represented by unix newline characters only (\n), and all endpoints must use https), require rotation of the vehicle identifier in deeplinks, remove ambiguity from `phone_number` and `price`, change 'bike' to 'vehicle' throughout the specification, and remove `bike_id` altogether from public feeds.
