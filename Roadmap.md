@@ -71,7 +71,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | 2021 Q2 | MobilityData | [Needs assessment](https://docs.google.com/document/d/1hYb24T1mEhUJWPpB3E8KTps8jB38C28A2kTqZzUHFfc/edit) for carsharing. |
 | 2021 Q3 | MobilityData | Revise [initial carsharing approach](https://github.com/NABSA/gbfs/pull/255) in issue.|
 | 2021 Q3 | Transport.data.gouv.fr | Open [pull request with proposed solution](https://github.com/NABSA/gbfs/pull/350).|
-| 2021 Q4 | MobilityData | Call for vote.|
+| 2021 Q4 | Transport.data.gouv.fr | Call for vote.|
 
 ### Internationalization of free-form text fields
 - Need: A way to represent free-form text fields in a language-relevant manner with as little redundancy and overhead as possible for producers and consumers. See [Issue #262](https://github.com/NABSA/gbfs/issues/262).
