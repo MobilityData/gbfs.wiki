@@ -24,8 +24,8 @@ Please get in touch with us at [sharedmobility@mobilitydata.org](mailto:sharedmo
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2021 Q4 | MobilityData | Needs assessment of catalog listing changes.|
-| 2022 Q1 | MobilityData | Needs analysis for archived datasets.|
-| 2022 Q2 | MobilityData | Migration of datasets to wiki database.|
+| 2022 Q1/Q2 | MobilityData | Needs analysis for wiki database.|
+
 
 ### GBFS grading scheme roadmap
 - Need: Consumers & regulatory bodies have requirements beyond pure compliance with the GBFS spec. Producers want to test validity against these, too.
