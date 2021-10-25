@@ -95,7 +95,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | 2022 Q2 | MobilityData | Call for vote.|
 
 ### Geofencing clarification and improvement
-- Need: Spec wording and supportive documentation for geofencing are insufficient for producers and consumers to implement the file with confidence. Rules related to parking, service areas, pricing, and other business rules cannot be adequately represented.
+- Need: Spec wording and supportive documentation for geofencing are insufficient for producers and consumers to implement the file with confidence. Rules related to parking, service areas, pricing, and other business rules cannot be adequately represented. See Issues [#364](https://github.com/NABSA/gbfs/issues/364), [#361](https://github.com/NABSA/gbfs/issues/361), and pull request [#349](https://github.com/NABSA/gbfs/pull/349).
 - Feature: Improved documentation, new fields in the geofencing file, and changes to how rules are represented.
 
 | 📅 | 👥 | 🛠️ |
