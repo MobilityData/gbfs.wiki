@@ -27,7 +27,7 @@ Please get in touch with us at [sharedmobility@mobilitydata.org](mailto:sharedmo
 | 2022 Q1/Q2 | MobilityData | Needs analysis for wiki database.|
 
 
-### GBFS grading scheme roadmap
+### GBFS grading scheme roadmap (moved to 2022 to allow for user experience with validator)
 - Need: Consumers & regulatory bodies have requirements beyond pure compliance with the GBFS spec. Producers want to test validity against these, too.
 - Feature: Plan for future grading scheme.
 
@@ -40,7 +40,7 @@ Please get in touch with us at [sharedmobility@mobilitydata.org](mailto:sharedmo
 ## Specification
 Planned improvements to the GBFS specification. The schedule roughly follows the order of: Q2 needs assessment, Q3 proposal, and Q4 voting; this would be followed by Q1 implementation and documentation in the following year. We are testing this structure to simplify the release schedule and streamline the process for stakeholder review and governance. If you have thoughts on the schedule, we would love to hear them!
 
-### Opening/system hours
+### Opening/system hours (added in v3.0-RC)
 - Need: A way to provide operating hours by station, move away from one-off hours representation to standard (OSM). See [Issue #289](https://github.com/NABSA/gbfs/issues/289). 
 - Feature: Improved representation of operating rules, removal of two existing GBFS endpoints.
 
@@ -51,7 +51,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | 2021 Q2 | MobilityData | Open [pull request with proposed solution](https://github.com/NABSA/gbfs/pull/328).|
 | 2021 Q4 | MobilityData | Call for vote if supportive producer is identified. |
 
-### Vehicle types & accessories
+### Vehicle types & accessories (added in v2.3-RC2 and v3.0-RC)
 - Need: A way to better represent the diverse shared mobility options available to travelers. See [Issue #319](https://github.com/NABSA/gbfs/issues/319).
 - Feature: Improved representation of vehicle details and accessories.
 
@@ -62,7 +62,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | 2021 Q3 | MobilityData | Open [pull request with proposed solution](https://github.com/NABSA/gbfs/pull/370).|
 | 2021 Q4 | MobilityData | Call for vote.|
 
-### Carsharing extension
+### Carsharing extension (added in v2.3-RC2)
 - Need: A way to better represent carsharing availability. Currently, 'car' is a vehicle type, and the v2.2 update to pricing was informed by carsharing pricing. But more fields will be needed to represent more complete carsharing information.
 - Feature: Ability to represent carsharing vehicles, stations, and operating rules.
 
@@ -79,7 +79,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
-| 2021 Q4 | MobilityData | Needs assessment for internationalization of free-form text fields. |
+| 2021 Q4 | MobilityData | [Needs assessment](https://github.com/NABSA/gbfs/issues/262#issuecomment-967238345) for internationalization of free-form text fields. |
 | 2022 Q1 | MobilityData | Develop proposal in issue.|
 | 2022 Q1 | MobilityData | Open pull request with proposed solution.|
 | 2022 Q2 | MobilityData | Call for vote.|
@@ -94,7 +94,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | 2022 Q1 | MobilityData | Open pull request with proposed solution.|
 | 2022 Q2 | MobilityData | Call for vote.|
 
-### Geofencing clarification and improvement
+### Geofencing clarification and improvement (added in v3.0-RC, further refinement needed)
 - Need: Spec wording and supportive documentation for geofencing are insufficient for producers and consumers to implement the file with confidence. Rules related to parking, service areas, pricing, and other business rules cannot be adequately represented. See Issues [#364](https://github.com/NABSA/gbfs/issues/364), [#361](https://github.com/NABSA/gbfs/issues/361), and pull request [#349](https://github.com/NABSA/gbfs/pull/349).
 - Feature: Improved documentation, new fields in the geofencing file, and changes to how rules are represented.
 
@@ -105,7 +105,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | 2022 Q1 | MobilityData | Open pull request with proposed solution.|
 | 2022 Q2 | MobilityData | Call for vote.|
 
-### v3.0 Clean-up
+### v3.0 Clean-up (added in v3.0-RC)
 - Need: There are several small improvements and clarifications to the specification, many of which are breaking. These will be proposed and voted on for inclusion in v3.0.
 - Feature: Transition some 'should's to 'must's (including: all files MUST be valid JSON, all data MUST be UTF-8 encoded, line breaks MUST be represented by unix newline characters only (\n), and all endpoints must use https), require rotation of the vehicle identifier in deeplinks, remove ambiguity from `phone_number` and `price`, change 'bike' to 'vehicle' throughout the specification, and remove `bike_id` altogether from public feeds.
 
@@ -118,26 +118,26 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 
 ### GBFS name change
 - Need: As GBFS has expanded to include more types of shared mobility, 'bikeshare' in the name has led to some confusion among existing and potential GBFS producers and consumers.
-- Feature: Revised name for GBFS that maintains the same initials for consistency but is more inclusive. This change does not require a vote and will be determined by MobilityData & NABSA.
+- Feature: Revised name for GBFS that maintains the same initials for consistency but is more inclusive. This change does not require a vote and will be determined by MobilityData & NABSA. Will follow on [Issue #354](https://github.com/NABSA/gbfs/pull/354) passing.
 
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2022 Q1 | MobilityData | Share name proposal in an issue.|
 | 2022 Q2 | MobilityData | Implement name change.|
 
-### Designate long-term support branch
+### Designate long-term support branch (added in v2.3-RC2)
 - Need: GBFS governance calls for the community to vote on a longterm support branch, or [LTS](https://github.com/NABSA/gbfs/blob/master/README.md#version-release-cycles). 
 - Feature: LTS branch that producers and consumers can refer to in developing policy and planning GBFS version support.
 
 | 📅 | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2021 Q4 | MobilityData | Develop proposal.|
-| 2022 Q1 | MobilityData | Call for vote. |
+| 2022 Q4 | MobilityData | Call for vote. |
 
 ## Training & Resources
 
 
-### Wiki updates
+### Wiki updates (moved to Q1 2022 as part of documentation overhaul)
 - Need: With increasing adoption of GBFS and momentum around improvement and clarification of the specification, there is an increasing need for training and resources. 
 - Feature: The GBFS wiki will be updated to include: a calendar of GBFS trainings and workshops, a [list of release candidate fields and files for which MobilityData is seeking implementers](https://github.com/NABSA/gbfs/wiki/Release-candidate-file-and-field-implementation-needs), examples of how the data in different GBFS fields and files are used and presented to travelers, GBFS' relation to other specifications (including [MDS](https://github.com/openmobilityfoundation/mobility-data-specification), [CDS-M](https://github.com/TOMP-WG/CDS-M), [TOMP-API](https://github.com/TOMP-WG/TOMP-API), [NeTEx](https://github.com/NeTEx-CEN/NeTEx), and [SIRI](https://github.com/SIRI-CEN/SIRI)), and a style guide for the specification.
 
@@ -145,7 +145,7 @@ Planned improvements to the GBFS specification. The schedule roughly follows the
 | ------------- | ------------- | ------------- |
 | 2021 Q4 | MobilityData | Wiki improvements drafted for community input.|
 
-### GBFS guides
+### GBFS guides (moved to Q1 2022 as part of documentation overhaul)
 - Need: GBFS Stakeholders have requested audience-specific guidance related to various parts of the GBFS lifecycle (for example, requiring GBFS in policy or understanding the benefits of GBFS).
 - Feature: MobilityData, in addition to ad-hoc articles to support understanding of new features, will create audience-specific documents to support the adoption of GBFS and to help improve the quality of GBFS data.
 
