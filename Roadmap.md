@@ -1,6 +1,6 @@
 👋  [MobilityData](https://mobilitydata.org/) created this space for you to share your big picture plans and to see ours.
 
-This is meant to be a list of major features coming up in the current quarter. (Features added in the previous quarter can be found at the end of the page.)
+This is meant to be a list of major features coming up in the current quarter. (Features added in the previous two quarters can be found at the end of the page. For a full version history of GBFS, see [Complete Version History](https://github.com/NABSA/gbfs/wiki/Complete-Version-History).
 
 Please [✏️  edit this page](https://github.com/NABSA/gbfs/wiki/Roadmap/_edit) to add your vision, interest, and work.
 
@@ -13,6 +13,69 @@ List of main point of contacts for the product roadmap:
 
 Please get in touch with us at [sharedmobility@mobilitydata.org](mailto:sharedmobility@mobilitydata.org) to coordinate contribution.
 ***
+
+# Q1 2022 (updated Dec 2021, subject to change!)
+## Tools
+
+### GBFS dataset catalog
+- Need: The reliability and completeness of systems.csv needs improvement for it to provide value for data consumers. 
+- Feature: With the release of the GBFS validator, the validation of catalog listings can be automatically shown. To determine if systems.csv is the most effective tool for the community's use, MobilityData will conduct a needs assessment.
+
+| 📅 | 👥 | 🛠️ |
+| ------------- | ------------- | ------------- |
+| 2022 Q1 | MobilityData | See validation results of datasets in dataset catalog.|
+| 2022 Q1/Q2 | MobilityData | Needs analysis for wiki database.|
+
+### GBFS validator
+- Need: With the GBFS validator released and already in use by many community members, the validator (and the JSON schemas it is directly linked to) need to remain up-to-date and able to be better integrated into data pipelines. In addition, the benefits of the validator could be experienced more broadly with the direct connection to the system catalog.
+- Feature: Update the JSON schemas and validator to reflect v2.3-RC2 and v3.0-RC. Link validation results directly to systems.csv. Allow the validator to be used as a command line tool.
+
+| 📅 | 👥 | 🛠️ |
+| ------------- | ------------- | ------------- |
+| 2022 Q1 | MobilityData | JSON schema & validator updated to reflect v2.3-RC2 and v3.0-RC.|
+| 2022 Q1 | MobilityData | See validation results of datasets in dataset catalog.|
+| 2022 Q1 | MobilityData | Allow for validator to be used as a command line tool.|
+
+## Specification
+Planned improvements to the GBFS specification. After major extensions in 2020 and 2021, we anticipate 2022 to be more focused on simplifying and clarifying existing functionality, alongside a small number of specification enhancements.
+
+### Geofencing
+- Need: Current geofencing representation through `geofencing_zones.json` is not consistent across producers and consumers. The specification itself is insufficient to industry needs for geofencing, and the documentation is not sufficiently clear.
+- Feature: A proposal for improved representation and documentation of geofencing.
+
+| 📅 | 👥 | 🛠️ |
+| ------------- | ------------- | ------------- |
+| 2021 Q4 | MobilityData | Based on community feedback, MobilityData will document concerns and propose a potential solution. |
+| 2022 Q1/Q2 | MobilityData | MobilityData will interview stakeholders to refine the proposal.|
+
+### Internationalization of free-form text fields
+- Need: A way to represent free-form text fields in a language-relevant manner with as little redundancy and overhead as possible for producers and consumers. See [Issue #262](https://github.com/NABSA/gbfs/issues/262).
+- Feature: A method for internationalization of relevant fields without a need to publish full feeds in each language.
+
+| 📅 | 👥 | 🛠️ |
+| ------------- | ------------- | ------------- |
+| 2021 Q4 | MobilityData | [Needs assessment](https://github.com/NABSA/gbfs/issues/262#issuecomment-967238345) for internationalization of free-form text fields. |
+| 2022 Q1 | MobilityData | Develop proposal in issue.|
+
+### Geographies endpoint
+- Need: A simpler, more standardized way to discover GBFS datasets and catalog them for consumption. See [Issue #306](https://github.com/NABSA/gbfs/issues/306).
+- Feature: A new GBFS endpoint that provides autos-discovery files for each system that a provider publishes GBFS for, by geography.
+
+| 📅 | 👥 | 🛠️ |
+| ------------- | ------------- | ------------- |
+| 2021 Q4 | MobilityData | Needs assessment for geographies endpoint, including [proposed solution](https://github.com/NABSA/gbfs/issues/306#issuecomment-924282485).|
+| 2022 Q1 | MobilityData | Open pull request with proposed solution.|
+
+## Training & Resources
+### Documentation overhaul
+- Need: Documentation supporting improved understanding and implementation of GBFS is spread across several mediums (videos, articles, in-spec documentation, wikis, slide decks, guides) and locations (GitHub, Medium, MobilityData.org, gbfs.mobilitydata.org, publicly available Google folders, recording links on external sites), and current documentation and training is not comprehensive. 
+- Feature: As MobilityData re-designs our existing GBFS resource center and brings our training resources up-to-date with the most recent versions, we will develop an integrated workplan for updating each resource/topic.
+
+| 📅 | 👥 | 🛠️ |
+| ------------- | ------------- | ------------- |
+| 2022 Q1 | MobilityData | MobilityData will identify existing resources, gaps in the resources, and the most appropriate home for each resource.|
+| 2022 Q1/Q2 | MobilityData | MobilityData will create workplans for individual documentation improvement projects.|
+
 
 # Q4 2021
 ## Tools
