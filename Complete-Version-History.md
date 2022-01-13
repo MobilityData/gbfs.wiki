@@ -45,9 +45,9 @@
 * [v3.0-Draft (future version)](https://github.com/NABSA/gbfs/blob/master/gbfs.md)
   * [#182](https://github.com/NABSA/gbfs/pull/182) - Require `license_url`, add attribution fields 
   * [#247](https://github.com/NABSA/gbfs/pull/247) - Required rotation of deeplinks vehicle identifier
-  * [#328](https://github.com/NABSA/gbfs/pull/328) - Change to OSM opening_hours format for times and dates
+  * [#328](https://github.com/NABSA/gbfs/pull/328) - Change to OSM Opening Hours format for times and dates
   * [#351](https://github.com/NABSA/gbfs/pull/351) - Add Phone Number to Field Types
   * [#352](https://github.com/NABSA/gbfs/pull/352) - Remove string field type from price field
   * [#354](https://github.com/NABSA/gbfs/pull/354) - Semantic Changes: Bike becomes Vehicle
-  * [#370](https://github.com/NABSA/gbfs/pull/370) - Extending vehicle_types.json
+  * [#370](https://github.com/NABSA/gbfs/pull/370) - Extending `vehicle_types.json`
   * [#384](https://github.com/NABSA/gbfs/pull/384) - File requirements and Clarifying changes
