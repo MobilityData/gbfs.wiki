@@ -15,26 +15,26 @@
 * [v2.0-RC (Release Candidate)](https://github.com/NABSA/gbfs/blob/v2.0-RC/gbfs.md)
   * [#147](https://github.com/NABSA/gbfs/pull/147) - Rotate `bike_id` on `free_bike_status`
   * [#182](https://github.com/NABSA/gbfs/pull/182) - Require `license_url`, add attribution fields 
-  * [#189](https://github.com/NABSA/gbfs/pull/189) - Require autodiscovery gbfs.json file, define feed names
+  * [#189](https://github.com/NABSA/gbfs/pull/189) - Require autodiscovery `gbfs.json` file, define feed names
   * [#195](https://github.com/NABSA/gbfs/pull/195) - Clarify `num_bikes_available` and `num_docks_available`
   * [#196](https://github.com/NABSA/gbfs/pull/196) - Change boolean from 1/0 to true/false
 * [v2.0](https://github.com/NABSA/gbfs/blob/v2.0/gbfs.md)
   * [#147](https://github.com/NABSA/gbfs/pull/147) - Rotate `bike_id` on `free_bike_status`
-  * [#189](https://github.com/NABSA/gbfs/pull/189) - Require autodiscovery gbfs.json file, define feed names
+  * [#189](https://github.com/NABSA/gbfs/pull/189) - Require autodiscovery `gbfs.json` file, define feed names
   * [#195](https://github.com/NABSA/gbfs/pull/195) - Clarify `num_bikes_available` and `num_docks_available`
   * [#196](https://github.com/NABSA/gbfs/pull/196) - Change boolean from 1/0 to true/false
 * [v2.1-RC (Release Candidate)](https://github.com/NABSA/gbfs/blob/v2.1-RC/gbfs.md)
   * [#136](https://github.com/NABSA/gbfs/pull/136) - Add vehicle type definitions
   * [#219](https://github.com/NABSA/gbfs/pull/219) - Add geofencing, virtual station, and dockless support
 * [v2.1-RC2 (Release Candidate)](https://github.com/NABSA/gbfs/blob/v2.1-RC2/gbfs.md)
-  * [#252](https://github.com/NABSA/gbfs/pull/252) - Extend system_pricing_plans.json
-  * [#261](https://github.com/NABSA/gbfs/pull/261) - Aggregate available vehicle_types at a station
+  * [#252](https://github.com/NABSA/gbfs/pull/252) - Extend `system_pricing_plans.json`
+  * [#261](https://github.com/NABSA/gbfs/pull/261) - Aggregate available `vehicle_types` at a station
 * [v2.1](https://github.com/NABSA/gbfs/blob/v2.1/gbfs.md)
   * [#136](https://github.com/NABSA/gbfs/pull/136) - Add vehicle type definitions
   * [#219](https://github.com/NABSA/gbfs/pull/219) - Add geofencing, virtual station, and dockless support
-  * [#261](https://github.com/NABSA/gbfs/pull/261) - Aggregate available vehicle_types at a station
+  * [#261](https://github.com/NABSA/gbfs/pull/261) - Aggregate available `vehicle_types` at a station
 * **[v2.2 Current Version](https://github.com/NABSA/gbfs/blob/v2.2/gbfs.md)**
-  * [#252](https://github.com/NABSA/gbfs/pull/252) - Extend system_pricing_plans.json
+  * [#252](https://github.com/NABSA/gbfs/pull/252) - Extend `system_pricing_plans.json`
 * [v2.3-RC (Release Candidate)](https://github.com/NABSA/gbfs/blob/v2.3-RC/gbfs.md)
   * [#329](https://github.com/NABSA/gbfs/pull/329) - Add vehicle drop off restrictions
   * [#330](https://github.com/NABSA/gbfs/pull/330) - Adding vehicle icons & brand information
@@ -42,6 +42,12 @@
   * [#335](https://github.com/NABSA/gbfs/pull/335) - Add pricing plans to vehicle types
   * [#336](https://github.com/NABSA/gbfs/pull/336) - Add fields for terms and privacy policy
   * [#340](https://github.com/NABSA/gbfs/pull/340) - Add field to designate stations that support vehicle charging
+* [v2.3-RC2 (Release Candidate)](https://github.com/NABSA/gbfs/blob/v2.3-RC2/gbfs.md)
+  * [#349](https://github.com/NABSA/gbfs/pull/349) - Add optional station_parking rule to `geofencing_zones.json`
+  * [#350](https://github.com/NABSA/gbfs/pull/350) - Carsharing extension
+  * [#370](https://github.com/NABSA/gbfs/pull/370) - ​​Extending `vehicle_types.json`
+  * [#386](https://github.com/NABSA/gbfs/pull/386) - Versioning and Long Term Support
+  * [#400](https://github.com/NABSA/gbfs/pull/400) - Changes to `return_types` field
 * [v3.0-Draft (future version)](https://github.com/NABSA/gbfs/blob/master/gbfs.md)
   * [#182](https://github.com/NABSA/gbfs/pull/182) - Require `license_url`, add attribution fields 
   * [#247](https://github.com/NABSA/gbfs/pull/247) - Required rotation of deeplinks vehicle identifier
