@@ -1,4 +1,4 @@
-👋  [MobilityData](https://mobilitydata.org/) created this space for you to share your big picture plans and to see ours.
+👋 &nbsp; [MobilityData](https://mobilitydata.org/) created this space for you to share your big picture plans and to see ours.
 
 **GBFS is an open project and we value your input.** <br />
 If you would like to contribute to the project please get in touch with us at [sharedmobility@mobilitydata.org](mailto:sharedmobility@mobilitydata.org) to coordinate contribution.
