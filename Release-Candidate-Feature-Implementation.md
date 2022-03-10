@@ -6,7 +6,7 @@ When a vote passes, the change is placed into Release Candidate (RC) status. The
 
 To support this process and ensure it is as timely as possible, [MobilityData](https://www.mobilitydata.org) tracks implementation through one-on-one discussions and other stakeholder events and by examining GBFS datasets. To improve this tracking process, GBFS data producers and consumers are encouraged to add their organization here if they have implemented or are planning on implementing any of these release candidate changes. After votes are called, MobilityData will update this list to reflect organizations that included an implementation note in their vote.
 
-Please [✏️  edit this page](https://github.com/NABSA/gbfs/wiki/Release-candidate-file-and-field-implementation-needs/_edit) to add your organization.
+Please [✏️  edit this page](https://github.com/NABSA/gbfs/wiki/Release-Candidate-Feature-Implementation/_edit) to add your organization.
 
 ## Release Candidate: [v2.3-RC2](https://github.com/NABSA/gbfs/blob/v2.3-RC2/gbfs.md)
 
