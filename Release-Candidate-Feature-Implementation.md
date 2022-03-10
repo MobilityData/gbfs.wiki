@@ -126,7 +126,8 @@ Extending vehicle_types.json
 **Potential Implementors** 
 | Organization  | Product owner | Producer / Consumer | Notes | Implementation URL | 
 | ------------- | ------------- | -------------  |------------- | ------------- |
-| [Superpedestrian](https://www.link.city/) | [ezmckinn](https://github.com/ezmckinn) | Producer | [Superpedestrian](https://www.link.city/) has added `scooter_seated` and `scooter_standing`| [GBFS](https://mds.linkyour.city/us_md_baltimore/vehicle_types.json)|
+| [Superpedestrian](https://www.link.city/) | [ezmckinn](https://github.com/ezmckinn) | Producer | [Superpedestrian](https://www.link.city/) has added `scooter_seated` and `scooter_standing`| [GBFS](https://mds.linkyour.city/gbfs/us_md_baltimore/vehicle_types.json)|
+| Your organization here?| | | | |
 
 ### Feature: [v2.3-RC2 - Carsharing extension](https://github.com/NABSA/gbfs/pull/350)
 
