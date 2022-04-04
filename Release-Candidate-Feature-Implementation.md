@@ -18,12 +18,12 @@ Note: Revisions to this feature were passed in [Changes to return_types field #4
  
 | Producer | Consumer |
 | :----: | :----: |
-|  ❌  |  ❌  |
+|  ✅   |  ✅  |
 
 **Potential Implementors** 
 | Organization  | Product owner | Producer / Consumer | Notes | Implementation URL | 
 | ------------- | ------------- | -------------  |------------- | ------------- |
- | [Entur](https://entur.no/) |  [@testower](https://github.com/testower) | Consumer |[Entur noted](https://github.com/NABSA/gbfs/pull/329#issuecomment-904502170) they would consume this data in their aggregation services.| | 
+ | [Entur](https://entur.no/) |  [@testower](https://github.com/testower) | Producer & Consumer |Entur has implemented all fields as part of their aggregation service|[Consuming](https://api.entur.io/graphql-explorer/mobility) - [Producing](https://api.entur.io/mobility/v2/gbfs)| 
 | [Communauto](https://communauto.com/) |  [@NicholasFrasie](https://github.com/NicolasFrasie) |Producer | [Communauto noted](https://github.com/NABSA/gbfs/pull/329#issuecomment-907075777) they would need to produce this data to support another proposal they have opened to [extend GBFS to support carsharing](https://github.com/NABSA/gbfs/pull/350).| |
 | [Dott](https://ridedott.com/) | [@viestat](https://github.com/viestat) |  Producer| [Dott noted](https://github.com/NABSA/gbfs/pull/329#issuecomment-907262592) that they will not implement until a solution for ['parking spots for free-floating operators'](https://github.com/NABSA/gbfs/issues/332) by [adding new geofencing rules](https://github.com/NABSA/gbfs/pull/349) or via another solution.| |
 | [Superpedestrian](https://www.superpedestrian.com/)  | [@ezmckinn](https://github.com/ezmckinn) | Producer | [Superpedestrian noted](https://github.com/NABSA/gbfs/pull/329#issuecomment-910862316) that, like Dott, they will not implement until a solution for ['parking spots for free-floating operators'](https://github.com/NABSA/gbfs/issues/332) by [adding new geofencing rules](https://github.com/NABSA/gbfs/pull/349) or via another solution.| |
@@ -78,7 +78,8 @@ Note: Revisions to this feature were passed in [Changes to return_types field #4
 | ------------- | ------------- | -------------  |------------- | ------------- |
 |[Google](https://developers.google.com/maps/) |[@kanagy](https://github.com/kanagy) | Consumer |[Google noted](https://github.com/NABSA/gbfs/pull/335#issuecomment-904194484) they will implement it for docked systems where `free_bike_status.json` is otherwise unnecessary.| |
 |[Entur](https://entur.no/)|[@testower](https://github.com/testower) | Consumer |[Entur noted](https://github.com/NABSA/gbfs/pull/335#issuecomment-904501614) they will implement in their aggregation services.| |
-|[Donkey Republic](https://www.donkey.bike/) | |Producer | Donkey Republic has added implemented this change. | [Donkey Republic's Geneva vehicle_types endpoint](https://stables.donkey.bike/api/public/gbfs/2/donkey_ge/fr/vehicle_types.json)|
+|[Donkey Republic](https://www.donkey.bike/) | |Producer | Donkey Republic has added implemented this change. | [Donkey Republic vehicle_types ](https://stables.donkey.bike/api/public/gbfs/2/donkey_ge/fr/vehicle_types.json)|
+| [PBSC](https://www.pbsc.com/)| |Producer| PBSC has implmented `default_pricing_plan_id | [PBSC vehicle_types](https://saguenay.publicbikesystem.net/operation/customer/gbfs/v2/en/vehicle_types)|
 | Your organization here? |  |  |  | |
 
 ### Feature: [v2.3-RC2 - Fields for terms and privacy policy](https://github.com/NABSA/gbfs/pull/336)
@@ -106,12 +107,13 @@ Note: Revisions to this feature were passed in [Changes to return_types field #4
  
 | Producer | Consumer |
 | :----: | :----: |
-|  ❌  |  ❌  |
+|   ✅  |   ✅  |
 
 **Potential Implementors** 
 | Organization  | Product owner | Producer / Consumer | Notes | Implementation URL | 
 | ------------- | ------------- | -------------  |------------- | ------------- |
 |[Nextbike](https://www.nextbike.net/)|[@nbdh](https://github.com/nbdh) | Producer | [Nextbike noted](https://github.com/NABSA/gbfs/pull/340#issuecomment-906432077) that they will add the field to their feeds.| |
+ | [Entur](https://entur.no/) |  [@testower](https://github.com/testower) | Producer & Consumer |Entur has implemented all fields as part of their aggregation service|[Consuming](https://api.entur.io/graphql-explorer/mobility) [Producing](https://api.entur.io/mobility/v2/gbfs)| 
 | Your organization here?| | | | |
 
 Extending vehicle_types.json
@@ -126,7 +128,7 @@ Extending vehicle_types.json
 **Potential Implementors** 
 | Organization  | Product owner | Producer / Consumer | Notes | Implementation URL | 
 | ------------- | ------------- | -------------  |------------- | ------------- |
-| [Superpedestrian](https://www.link.city/) | [ezmckinn](https://github.com/ezmckinn) | Producer | [Superpedestrian](https://www.link.city/) has added `scooter_seated` and `scooter_standing`| [GBFS](https://mds.linkyour.city/gbfs/us_md_baltimore/vehicle_types.json)|
+| [Superpedestrian](https://www.link.city/) | [ezmckinn](https://github.com/ezmckinn) | Producer | [Superpedestrian](https://www.link.city/) has added `scooter_seated` and `scooter_standing`| [vehicle_types.json](https://mds.linkyour.city/gbfs/us_md_baltimore/vehicle_types.json)|
 | Your organization here?| | | | |
 
 ### Feature: [v2.3-RC2 - Carsharing extension](https://github.com/NABSA/gbfs/pull/350)
