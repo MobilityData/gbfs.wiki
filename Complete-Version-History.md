@@ -35,7 +35,7 @@
   * [#261](https://github.com/NABSA/gbfs/pull/261) - Aggregate available `vehicle_types` at a station
 * [v2.2-RC (Release Candidate)](https://github.com/NABSA/gbfs/tree/v2.2-RC)
   * [#252](https://github.com/NABSA/gbfs/pull/252) - Extend `system_pricing_plans.json`
-* **[v2.2 Current Version](https://github.com/NABSA/gbfs/blob/v2.2/gbfs.md)**
+  *[v2.2](https://github.com/NABSA/gbfs/blob/v2.2/gbfs.md)
   * [#252](https://github.com/NABSA/gbfs/pull/252) - Extend `system_pricing_plans.json`
 * [v2.3-RC (Release Candidate)](https://github.com/NABSA/gbfs/blob/v2.3-RC/gbfs.md)
   * [#329](https://github.com/NABSA/gbfs/pull/329) - Add vehicle drop off restrictions
@@ -45,6 +45,18 @@
   * [#336](https://github.com/NABSA/gbfs/pull/336) - Add fields for terms and privacy policy
   * [#340](https://github.com/NABSA/gbfs/pull/340) - Add field to designate stations that support vehicle charging
 * [v2.3-RC2 (Release Candidate)](https://github.com/NABSA/gbfs/blob/v2.3-RC2/gbfs.md)
+  * [#349](https://github.com/NABSA/gbfs/pull/349) - Add optional station_parking rule to `geofencing_zones.json`
+  * [#350](https://github.com/NABSA/gbfs/pull/350) - Carsharing extension
+  * [#370](https://github.com/NABSA/gbfs/pull/370) - ​​Extending `vehicle_types.json`
+  * [#386](https://github.com/NABSA/gbfs/pull/386) - Versioning and Long Term Support
+  * [#400](https://github.com/NABSA/gbfs/pull/400) - Changes to `return_types` field
+* **[v2.3 Current Version](https://github.com/NABSA/gbfs/blob/v2.3/gbfs.md)**
+  * [#329](https://github.com/NABSA/gbfs/pull/329) - Add vehicle drop off restrictions
+  * [#330](https://github.com/NABSA/gbfs/pull/330) - Adding vehicle icons & brand information
+  * [#331](https://github.com/NABSA/gbfs/pull/331) - Reserve time for vehicle types and pricing plans
+  * [#335](https://github.com/NABSA/gbfs/pull/335) - Add pricing plans to vehicle types
+  * [#336](https://github.com/NABSA/gbfs/pull/336) - Add fields for terms and privacy policy
+  * [#340](https://github.com/NABSA/gbfs/pull/340) - Add field to designate stations that support vehicle charging
   * [#349](https://github.com/NABSA/gbfs/pull/349) - Add optional station_parking rule to `geofencing_zones.json`
   * [#350](https://github.com/NABSA/gbfs/pull/350) - Carsharing extension
   * [#370](https://github.com/NABSA/gbfs/pull/370) - ​​Extending `vehicle_types.json`
