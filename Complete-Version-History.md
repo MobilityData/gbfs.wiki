@@ -33,7 +33,7 @@
   * [#136](https://github.com/NABSA/gbfs/pull/136) - Add vehicle type definitions
   * [#219](https://github.com/NABSA/gbfs/pull/219) - Add geofencing, virtual station, and dockless support
   * [#261](https://github.com/NABSA/gbfs/pull/261) - Aggregate available `vehicle_types` at a station
-* [v2.2-RC](https://github.com/NABSA/gbfs/tree/v2.2-RC)
+* [v2.2-RC (Release Candidate)](https://github.com/NABSA/gbfs/tree/v2.2-RC)
   * [#252](https://github.com/NABSA/gbfs/pull/252) - Extend `system_pricing_plans.json`
 * **[v2.2 Current Version](https://github.com/NABSA/gbfs/blob/v2.2/gbfs.md)**
   * [#252](https://github.com/NABSA/gbfs/pull/252) - Extend `system_pricing_plans.json`
