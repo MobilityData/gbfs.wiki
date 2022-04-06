@@ -64,8 +64,9 @@ Planned improvements to the GBFS specification. After major extensions in 2020 a
 
 | 📅 | 👥 | 🛠️ | 📝 |
 | ------------- | ------------- | ------------- | ------------- |
-| 2022 Q1 | MobilityData | JSON schema & validator updated to reflect v2.3-RC2.| *in progress* |
-| 2022 Q1 | MobilityData | Allow for validator to be used as a command line tool.| *planned* |
+| 2022 Q1 | MobilityData | JSON schema & validator updated to reflect v2.3-RC2.| ✅ &nbsp;*completed* |
+| 2022 Q2 | MobilityData | JSON schema & validator updated to reflect v2.3.| *in progress* |
+| 2022 Q3 | MobilityData | Allow for validator to be used as a command line tool.| *planned* |
 
 
 
@@ -76,7 +77,7 @@ Planned improvements to the GBFS specification. After major extensions in 2020 a
 
 | 📅 | 👥 | 🛠️ | 📝 |
 | ------------- | ------------- | ------------- | ------------- |
-| 2022 Q1 | MobilityData | MobilityData will identify existing resources, gaps in the resources, and the most appropriate home for each resource.| *in progress* |
+| 2022 Q1 | MobilityData | MobilityData will identify existing resources, gaps in the resources, and the most appropriate home for each resource.| ✅ &nbsp;*completed*|
 | 2022 Q1/Q2 | MobilityData | MobilityData will create workplans for individual documentation improvement projects.| *in progress* |
 
 
