@@ -35,7 +35,7 @@
   * [#261](https://github.com/NABSA/gbfs/pull/261) - Aggregate available `vehicle_types` at a station
 * [v2.2-RC (Release Candidate)](https://github.com/NABSA/gbfs/tree/v2.2-RC)
   * [#252](https://github.com/NABSA/gbfs/pull/252) - Extend `system_pricing_plans.json`
-  *[v2.2](https://github.com/NABSA/gbfs/blob/v2.2/gbfs.md)
+* [v2.2](https://github.com/NABSA/gbfs/blob/v2.2/gbfs.md)
   * [#252](https://github.com/NABSA/gbfs/pull/252) - Extend `system_pricing_plans.json`
 * [v2.3-RC (Release Candidate)](https://github.com/NABSA/gbfs/blob/v2.3-RC/gbfs.md)
   * [#329](https://github.com/NABSA/gbfs/pull/329) - Add vehicle drop off restrictions
