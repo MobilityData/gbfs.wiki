@@ -71,3 +71,9 @@
   * [#354](https://github.com/NABSA/gbfs/pull/354) - Semantic Changes: Bike becomes Vehicle
   * [#370](https://github.com/NABSA/gbfs/pull/370) - Extending `vehicle_types.json`
   * [#384](https://github.com/NABSA/gbfs/pull/384) - File requirements and Clarifying changes
+  * [#407](https://github.com/MobilityData/gbfs/pull/407) - Changes to data structures
+  * [#454](https://github.com/MobilityData/gbfs/pull/454) - Feed_contact_email required
+  * [#457](https://github.com/MobilityData/gbfs/pull/457) - Reservation price
+  * [#460](https://github.com/MobilityData/gbfs/pull/460) - Internationalization of free-form text
+  * [#462](https://github.com/MobilityData/gbfs/pull/462) - New endpoint - manifest.json
+  * [#470](https://github.com/MobilityData/gbfs/pull/470) - Add description to vehicle_types
