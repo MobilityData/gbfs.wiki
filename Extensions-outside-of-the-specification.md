@@ -7,5 +7,5 @@ Field names of extensions should be prefixed with an underscore ( _) character. 
 Submitted by | Field Name | File Name | Defines
 ---|---|---|---
 Publisher's name|_field_name|Name of GBFS endpoint where field is used|Description of purpose or use
-nextbike | _description | vehicle_types.json | OPTIONAL String Customer-readable description of the vehicle type outlining special features or how-tos. 
+nextbike | _description | vehicle_types.json | OPTIONAL String Customer-readable description of the vehicle type outlining special features or how-tos. <br> **NOTE: This is extension is now reflected in v3.0-RC.**
  | | | 
