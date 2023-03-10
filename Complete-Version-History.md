@@ -77,3 +77,5 @@
   * [#460](https://github.com/MobilityData/gbfs/pull/460) - Internationalization of free-form text
   * [#462](https://github.com/MobilityData/gbfs/pull/462) - New endpoint - manifest.json
   * [#470](https://github.com/MobilityData/gbfs/pull/470) - Add description to vehicle_types
+  * [#474](https://github.com/MobilityData/gbfs/pull/474) - Require lowercase enums
+  * [#481](https://github.com/MobilityData/gbfs/pull/481) - Geofencing refactor
