@@ -62,7 +62,7 @@
   * [#370](https://github.com/NABSA/gbfs/pull/370) - ​​Extending `vehicle_types.json`
   * [#386](https://github.com/NABSA/gbfs/pull/386) - Versioning and Long Term Support
   * [#400](https://github.com/NABSA/gbfs/pull/400) - Changes to `return_types` field
-* [v3.0-Draft (future version)](https://github.com/NABSA/gbfs/blob/master/gbfs.md)
+* [v3.0-RC](https://github.com/NABSA/gbfs/blob/master/gbfs.md)
   * [#182](https://github.com/NABSA/gbfs/pull/182) - Require `license_url`, add attribution fields 
   * [#247](https://github.com/NABSA/gbfs/pull/247) - Required rotation of deeplinks vehicle identifier
   * [#328](https://github.com/NABSA/gbfs/pull/328) - Change to OSM Opening Hours format for times and dates
