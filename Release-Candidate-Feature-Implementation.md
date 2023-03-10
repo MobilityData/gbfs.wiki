@@ -8,47 +8,45 @@ To support this process and ensure it is as timely as possible, [MobilityData](h
 
 Please [✏️  edit this page](https://github.com/NABSA/gbfs/wiki/Release-Candidate-Feature-Implementation/_edit) to add your organization.
 
-##  [ v3.0-Draft (future version)](https://github.com/NABSA/gbfs/gbfs.md)
+##  [ v3.0-RC](https://github.com/NABSA/gbfs/gbfs.md)
 The following items have passed through the voting process and will be included in the next MAJOR version.
 
-### Feature: [v3.0-Draft - Change to OSM opening_hours format for times and dates](https://github.com/NABSA/gbfs/pull/328)
+**Implementation Status:**
+ 
+| Feature | Producer | Consumer |
+| ---- | :----: | :----: |
+|[#182](https://github.com/NABSA/gbfs/pull/182) - Require license_url, add attribution fields  |  ❌  | ❌  |
+|[#247](https://github.com/NABSA/gbfs/pull/247) - Required rotation of deeplinks vehicle identifier  |  ❌  | ❌  |
+|[#328](https://github.com/NABSA/gbfs/pull/328) - Change to OSM Opening Hours format for times and dates |  ❌  | ❌  |
+|[#354](https://github.com/NABSA/gbfs/pull/354) - Semantic Changes: Bike becomes Vehicle  |  ❌  | ❌  |
+|[#370](https://github.com/NABSA/gbfs/pull/370) - Extending vehicle_types.json  |  ❌  | ❌  |
+|[#384](https://github.com/NABSA/gbfs/pull/384) - File requirements and Clarifying changes  |  ❌  | ❌  |
+|[#407](https://github.com/MobilityData/gbfs/pull/407) - Changes to data structures  |  ❌  | ❌  |
+|[#454](https://github.com/MobilityData/gbfs/pull/454) - Feed_contact_email required  |  ❌  | ❌  |
+|[#457](https://github.com/MobilityData/gbfs/pull/457) - Reservation price  |  ❌  | ❌  |
+|[#460](https://github.com/MobilityData/gbfs/pull/460) - Internationalization of free-form text  |  ❌  | ❌  |
+|[#462](https://github.com/MobilityData/gbfs/pull/462) - New endpoint - manifest.json  |  ❌  | ❌  |
+|[#470](https://github.com/MobilityData/gbfs/pull/470) - Add description to vehicle_types  |  ❌  | ❌  |
+|[[#481](https://github.com/MobilityData/gbfs/pull/481) - Geofencing refactor  |  ❌  | ❌  |
+
+
+**Potential Implementors** 
+| Feature | Organization  | Product owner | Producer / Consumer | Notes | Implementation URL | 
+| -------------| ------------- | ------------- | -------------  |------------- | ------------- |
+| [Required rotation of deeplinks vehicle identifier](https://github.com/NABSA/gbfs/pull/247) |[Google](https://developers.google.com/maps/) |[@kanagy](https://github.com/kanagy) | Consumer |[Google noted](https://github.com/NABSA/gbfs/pull/247#issuecomment-982157074) they will use whatever links are present in the feed.| 
+| | Your organization here?| | | | |
+
+
+### Version: [vx.x]()
 
 **Implementation Status:**
  
-| Producer | Consumer |
-| :----: | :----: |
-|  ❌  |  ❌  |
+| Feature | Producer | Consumer |
+| :----: | :----: | :----: |
+|  ❌  |  ❌  | ❌  |
 
 **Potential Implementors** 
-| Organization  | Product owner | Producer / Consumer | Notes | Implementation URL | 
-| ------------- | ------------- | -------------  |------------- | ------------- |
-| Your organization here?| | | | |
-
-### Feature: [v3.0-Draft - Required rotation of deeplinks vehicle identifier](https://github.com/NABSA/gbfs/pull/247)
-
-**Implementation Status:**
- 
-| Producer | Consumer |
-| :----: | :----: |
-|  ❌  |  ❌  |
-
-**Potential Implementors** 
-| Organization  | Product owner | Producer / Consumer | Notes | Implementation URL | 
-| ------------- | ------------- | -------------  |------------- | ------------- |
-|[Google](https://developers.google.com/maps/) |[@kanagy](https://github.com/kanagy) | Consumer |[Google noted](https://github.com/NABSA/gbfs/pull/247#issuecomment-982157074) they will use whatever links are present in the feed.| |
-| Your organization here?| | | | |
-<!---
-Feature Template
-### Feature: [vx.x]()
-
-**Implementation Status:**
- 
-| Producer | Consumer |
-| :----: | :----: |
-|  ❌  |  ❌  |
-
-**Potential Implementors** 
-| Organization  | Product owner | Producer / Consumer | Notes | Implementation URL | 
-| ------------- | ------------- | -------------  |------------- | ------------- |
+| Feature | Organization  | Product owner | Producer / Consumer | Notes | Implementation URL | 
+| ------------- | ------------- | ------------- | -------------  |------------- | ------------- |
 
 --->
