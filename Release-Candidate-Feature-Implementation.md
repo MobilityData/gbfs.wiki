@@ -27,13 +27,20 @@ The following items have passed through the voting process and will be included 
 |[#460](https://github.com/MobilityData/gbfs/pull/460) - Internationalization of free-form text  |  ❌  | ❌  |
 |[#462](https://github.com/MobilityData/gbfs/pull/462) - New endpoint - manifest.json  |  ❌  | ❌  |
 |[#470](https://github.com/MobilityData/gbfs/pull/470) - Add description to vehicle_types  |  ❌  | ❌  |
-|[[#481](https://github.com/MobilityData/gbfs/pull/481) - Geofencing refactor  |  ❌  | ❌  |
+|[#474](https://github.com/MobilityData/gbfs/pull/474) - Require lowercase enums | ❌  | ❌  |
+|[#481](https://github.com/MobilityData/gbfs/pull/481) - Geofencing refactor  |  ❌  | ❌  |
 
 
 **Potential Implementors** 
 | Feature | Organization  | Product owner | Producer / Consumer | Notes | Implementation URL | 
 | -------------| ------------- | ------------- | -------------  |------------- | ------------- |
 | [Required rotation of deeplinks vehicle identifier](https://github.com/NABSA/gbfs/pull/247) |[Google](https://developers.google.com/maps/) |[@kanagy](https://github.com/kanagy) | Consumer |[Google noted](https://github.com/NABSA/gbfs/pull/247#issuecomment-982157074) they will use whatever links are present in the feed.| 
+| [Internationalization of free form text](https://github.com/MobilityData/gbfs/pull/460) | [nextbike by TIER](https://www.nextbike.de/en/) | [@rootsixtysix](https://github.com/rootsixtysix) | Producer | [nextbike by TIER noted](https://github.com/MobilityData/gbfs/pull/460#issuecomment-1396773209) they would implement the change.|
+| [New endpoint - manifest.json](https://github.com/MobilityData/gbfs/pull/462) | [whereto.app](https://www.futuretap.com/apps/whereto) | [@futuretap](https://github.com/futuretap) | Consumer | [whereto.app noted](https://github.com/MobilityData/gbfs/pull/462#issuecomment-1378455234) they will make use of this new endpoint. |
+| [Require lowercase enums](https://github.com/MobilityData/gbfs/pull/474) | [Joyride](https://joyride.city/) | [@benwedge](https://github.com/benwedge) | Producer | [Joyride noted](https://github.com/MobilityData/gbfs/pull/474#issuecomment-1448279607) they would comply with this change. |
+| [Require lowercase enums](https://github.com/MobilityData/gbfs/pull/474) | [Entur](https://entur.no/) | [@testower](https://github.com/testower) | Consumer | [Entur noted](https://github.com/MobilityData/gbfs/pull/474#issuecomment-1448136836) they would implement this change. |
+| [Geofencing refactor](https://github.com/MobilityData/gbfs/pull/481) | [CROW](https://crowplatform.com/) | [@sven4all](https://github.com/sven4all) | Consumer | [CROW noted](https://github.com/MobilityData/gbfs/pull/481#issuecomment-1447936089) they will implement these changes in the coming month. |
+| [Geofencing refactor](https://github.com/MobilityData/gbfs/pull/481) | [Entur](https://entur.no/) | [@testower](https://github.com/testower) | Consumer | [Entur noted](https://github.com/MobilityData/gbfs/pull/481#issuecomment-1447706707) they will implement support for these changes. |
 | | Your organization here?| | | | |
 
 
