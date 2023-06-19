@@ -15,20 +15,20 @@ The following items have passed through the voting process and will be included 
  
 | Feature | Producer | Consumer |
 | ---- | :----: | :----: |
-|[#182](https://github.com/NABSA/gbfs/pull/182) - Require license_url, add attribution fields  |  ❌  | ❌  |
+|[#182](https://github.com/NABSA/gbfs/pull/182) - Require license_url, add attribution fields  |  🚧 Test feeds received from [Flamingo](https://flamingoscooters.com/) | ❌  |
 |[#247](https://github.com/NABSA/gbfs/pull/247) - Required rotation of deeplinks vehicle identifier  |  ❌  | ❌  |
-|[#328](https://github.com/NABSA/gbfs/pull/328) - Change to OSM Opening Hours format for times and dates |  ❌  | ❌  |
-|[#354](https://github.com/NABSA/gbfs/pull/354) - Semantic Changes: Bike becomes Vehicle  |  ❌  | ❌  |
-|[#370](https://github.com/NABSA/gbfs/pull/370) - Extending vehicle_types.json  |  ❌  | ❌  |
-|[#384](https://github.com/NABSA/gbfs/pull/384) - File requirements and Clarifying changes  |  ❌  | ❌  |
+|[#328](https://github.com/NABSA/gbfs/pull/328) - Change to OSM Opening Hours format for times and dates |   🚧 Test feeds received from [Flamingo](https://flamingoscooters.com/)  | ❌  |
+|[#354](https://github.com/NABSA/gbfs/pull/354) - Semantic Changes: Bike becomes Vehicle  |   🚧 Test feeds received from [Flamingo](https://flamingoscooters.com/)  | ❌  |
+|[#370](https://github.com/NABSA/gbfs/pull/370) - Extending vehicle_types.json  |   🚧 Test feeds received from [Flamingo](https://flamingoscooters.com/)  | ❌  |
+|[#384](https://github.com/NABSA/gbfs/pull/384) - File requirements and Clarifying changes  |   🚧 Test feeds received from [Flamingo](https://flamingoscooters.com/)  | ❌  |
 |[#407](https://github.com/MobilityData/gbfs/pull/407) - Changes to data structures  |  ❌  | ❌  |
-|[#454](https://github.com/MobilityData/gbfs/pull/454) - Feed_contact_email required  |  ❌  | ❌  |
+|[#454](https://github.com/MobilityData/gbfs/pull/454) - Feed_contact_email required  |   🚧 Test feeds received from [Flamingo](https://flamingoscooters.com/)  | ❌  |
 |[#457](https://github.com/MobilityData/gbfs/pull/457) - Reservation price  |  ❌  | ❌  |
-|[#460](https://github.com/MobilityData/gbfs/pull/460) - Internationalization of free-form text  |  ❌  | ❌  |
-|[#462](https://github.com/MobilityData/gbfs/pull/462) - New endpoint - manifest.json  |  ❌  | ❌  |
-|[#470](https://github.com/MobilityData/gbfs/pull/470) - Add description to vehicle_types  |  ❌  | ❌  |
-|[#474](https://github.com/MobilityData/gbfs/pull/474) - Require lowercase enums | ❌  | ❌  |
-|[#481](https://github.com/MobilityData/gbfs/pull/481) - Geofencing refactor  |  ❌  | ❌  |
+|[#460](https://github.com/MobilityData/gbfs/pull/460) - Internationalization of free-form text  |   🚧 Test feeds received from [Flamingo](https://flamingoscooters.com/)  | ❌  |
+|[#462](https://github.com/MobilityData/gbfs/pull/462) - New endpoint - manifest.json  |   🚧 Test feeds received from [Flamingo](https://flamingoscooters.com/)  | ❌  |
+|[#470](https://github.com/MobilityData/gbfs/pull/470) - Add description to vehicle_types  |   🚧 Test feeds received from [Flamingo](https://flamingoscooters.com/)  | ❌  |
+|[#474](https://github.com/MobilityData/gbfs/pull/474) - Require lowercase enums |  🚧 Test feeds received from [Flamingo](https://flamingoscooters.com/)  | ❌  |
+|[#481](https://github.com/MobilityData/gbfs/pull/481) - Geofencing refactor  |   🚧 Test feeds received from [Flamingo](https://flamingoscooters.com/)  | ❌  |
 
 
 **Potential Implementors** 
