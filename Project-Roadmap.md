@@ -60,7 +60,7 @@ Planned improvements to the GBFS specification. After major extensions in 2020 a
 
 ### GBFS validator
 - Need: With the GBFS validator released and already in use by many community members, the validator (and the JSON schemas it is directly linked to) need to remain up-to-date and able to be better integrated into data pipelines. In addition, the benefits of the validator could be experienced more broadly with the direct connection to the system catalog.
-- Feature: Update the JSON schemas and validator to reflect v2.3-RC2. Link validation results directly to systems listed in[systems.csv](https://github.com/NABSA/gbfs/blob/master/systems.csv). Allow the validator to be used as a command line tool.
+- Feature: Update the JSON schemas and validator to reflect v2.3-RC2. Link validation results directly to systems listed in [systems.csv](https://github.com/NABSA/gbfs/blob/master/systems.csv). Allow the validator to be used as a command line tool.
 
 | 📅 | 👥 | 🛠️ | 📝 |
 | ------------- | ------------- | ------------- | ------------- |
