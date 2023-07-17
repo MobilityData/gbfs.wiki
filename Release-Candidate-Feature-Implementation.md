@@ -8,32 +8,32 @@ To support this process and ensure it is as timely as possible, [MobilityData](h
 
 Please [✏️  edit this page](https://github.com/NABSA/gbfs/wiki/Release-Candidate-Feature-Implementation/_edit) to add your organization.
 
-##  [ v3.0-RC](https://github.com/NABSA/gbfs/gbfs.md)
+##  [v3.0-RC](https://github.com/NABSA/gbfs/gbfs.md)
 The following items have passed through the voting process and will be included in the next MAJOR version.
 
 **Implementation Status:**
  
 | Feature | Producer | Consumer |
 | ---- | :----: | :----: |
-|[#182](https://github.com/NABSA/gbfs/pull/182) - Require license_url, add attribution fields  |  🚧 Test feeds received from [Flamingo](https://flamingoscooters.com/) | ❌  |
+|[#182](https://github.com/NABSA/gbfs/pull/182) - Require license_url, add attribution fields  |  ✅  [Feed](https://data.rideflamingo.com/gbfs/3/manifest.json) received from [Flamingo](https://flamingoscooters.com/) | 🚧 [whereto.app](https://www.futuretap.com/apps/whereto) working on integration  |
 |[#247](https://github.com/NABSA/gbfs/pull/247) - Required rotation of deeplinks vehicle identifier  |  ❌  | ❌  |
-|[#328](https://github.com/NABSA/gbfs/pull/328) - Change to OSM Opening Hours format for times and dates |   🚧 Test feeds received from [Flamingo](https://flamingoscooters.com/)  | ❌  |
-|[#354](https://github.com/NABSA/gbfs/pull/354) - Semantic Changes: Bike becomes Vehicle  |   🚧 Test feeds received from [Flamingo](https://flamingoscooters.com/)  | ❌  |
-|[#370](https://github.com/NABSA/gbfs/pull/370) - Extending vehicle_types.json  |   🚧 Test feeds received from [Flamingo](https://flamingoscooters.com/)  | ❌  |
-|[#384](https://github.com/NABSA/gbfs/pull/384) - File requirements and Clarifying changes  |   🚧 Test feeds received from [Flamingo](https://flamingoscooters.com/)  | ❌  |
+|[#328](https://github.com/NABSA/gbfs/pull/328) - Change to OSM Opening Hours format for times and dates |   ✅  [Feed](https://data.rideflamingo.com/gbfs/3/manifest.json) received from [Flamingo](https://flamingoscooters.com/)  | 🚧 [whereto.app](https://www.futuretap.com/apps/whereto) working on integration  |
+|[#354](https://github.com/NABSA/gbfs/pull/354) - Semantic Changes: Bike becomes Vehicle  |   ✅  [Feed](https://data.rideflamingo.com/gbfs/3/manifest.json) received from [Flamingo](https://flamingoscooters.com/)  | 🚧 [whereto.app](https://www.futuretap.com/apps/whereto) working on integration  |
+|[#370](https://github.com/NABSA/gbfs/pull/370) - Extending vehicle_types.json  |   ✅  [Feed](https://data.rideflamingo.com/gbfs/3/manifest.json) received from [Flamingo](https://flamingoscooters.com/)  | 🚧 [whereto.app](https://www.futuretap.com/apps/whereto) working on integration  |
+|[#384](https://github.com/NABSA/gbfs/pull/384) - File requirements and Clarifying changes  |   ✅  [Feed](https://data.rideflamingo.com/gbfs/3/manifest.json) received from [Flamingo](https://flamingoscooters.com/)  | 🚧 [whereto.app](https://www.futuretap.com/apps/whereto) working on integration  |
 |[#407](https://github.com/MobilityData/gbfs/pull/407) - Changes to data structures  |  ❌  | ❌  |
-|[#454](https://github.com/MobilityData/gbfs/pull/454) - Feed_contact_email required  |   🚧 Test feeds received from [Flamingo](https://flamingoscooters.com/)  | ❌  |
+|[#454](https://github.com/MobilityData/gbfs/pull/454) - Feed_contact_email required  |   ✅  [Feed](https://data.rideflamingo.com/gbfs/3/manifest.json) received from [Flamingo](https://flamingoscooters.com/)  | 🚧 [whereto.app](https://www.futuretap.com/apps/whereto) working on integration  |
 |[#457](https://github.com/MobilityData/gbfs/pull/457) - Reservation price  |  ❌  | ❌  |
-|[#460](https://github.com/MobilityData/gbfs/pull/460) - Internationalization of free-form text  |   🚧 Test feeds received from [Flamingo](https://flamingoscooters.com/)  | ❌  |
-|[#462](https://github.com/MobilityData/gbfs/pull/462) - New endpoint - manifest.json  |   🚧 Test feeds received from [Flamingo](https://flamingoscooters.com/)  | ❌  |
-|[#470](https://github.com/MobilityData/gbfs/pull/470) - Add description to vehicle_types  |   🚧 Test feeds received from [Flamingo](https://flamingoscooters.com/)  | ❌  |
-|[#474](https://github.com/MobilityData/gbfs/pull/474) - Require lowercase enums |  🚧 Test feeds received from [Flamingo](https://flamingoscooters.com/)  | ❌  |
-|[#481](https://github.com/MobilityData/gbfs/pull/481) - Geofencing refactor  |   🚧 Test feeds received from [Flamingo](https://flamingoscooters.com/)  | ❌  |
+|[#460](https://github.com/MobilityData/gbfs/pull/460) - Internationalization of free-form text  |   ✅  [Feed](https://data.rideflamingo.com/gbfs/3/manifest.json) received from [Flamingo](https://flamingoscooters.com/)  | 🚧 [whereto.app](https://www.futuretap.com/apps/whereto) working on integration  |
+|[#462](https://github.com/MobilityData/gbfs/pull/462) - New endpoint - manifest.json  |   ✅  [Feed](https://data.rideflamingo.com/gbfs/3/manifest.json) received from [Flamingo](https://flamingoscooters.com/)  | 🚧 [whereto.app](https://www.futuretap.com/apps/whereto) working on integration  |
+|[#470](https://github.com/MobilityData/gbfs/pull/470) - Add description to vehicle_types  |   ✅  [Feed](https://data.rideflamingo.com/gbfs/3/manifest.json) received from [Flamingo](https://flamingoscooters.com/)  | 🚧 [whereto.app](https://www.futuretap.com/apps/whereto) working on integration  |
+|[#474](https://github.com/MobilityData/gbfs/pull/474) - Require lowercase enums |  ✅  [Feed](https://data.rideflamingo.com/gbfs/3/manifest.json) received from [Flamingo](https://flamingoscooters.com/)  | 🚧 [whereto.app](https://www.futuretap.com/apps/whereto) working on integration  |
+|[#481](https://github.com/MobilityData/gbfs/pull/481) - Geofencing refactor  |   ✅  [Feed](https://data.rideflamingo.com/gbfs/3/manifest.json) received from [Flamingo](https://flamingoscooters.com/)  | 🚧 [whereto.app](https://www.futuretap.com/apps/whereto) working on integration  |
 
 
 **Potential Implementors** 
-| Feature | Organization  | Product owner | Producer / Consumer | Notes | Implementation URL | 
-| -------------| ------------- | ------------- | -------------  |------------- | ------------- |
+| Feature | Organization  | Product owner | Producer / Consumer | Notes |
+| -------------| ------------- | ------------- | -------------  |------------- |
 | [Required rotation of deeplinks vehicle identifier](https://github.com/NABSA/gbfs/pull/247) |[Google](https://developers.google.com/maps/) |[@kanagy](https://github.com/kanagy) | Consumer |[Google noted](https://github.com/NABSA/gbfs/pull/247#issuecomment-982157074) they will use whatever links are present in the feed.| 
 | [Semantic Changes: Bike becomes Vehicle](https://github.com/NABSA/gbfs/pull/354) | [Superpedestrian](https://superpedestrian.com/) | [@ezmckinn](https://github.com/ezmckinn) | Producer | Superpedestrian noted (via email) they would implement the change | 
 | [Reservation Price](https://github.com/NABSA/gbfs/pull/457) | [Superpedestrian](https://superpedestrian.com/) | [@ezmckinn](https://github.com/ezmckinn) | Producer | Superpedestrian noted (via email) they would implement the change. | 
@@ -56,7 +56,7 @@ The following items have passed through the voting process and will be included 
 |  ❌  |  ❌  | ❌  |
 
 **Potential Implementors** 
-| Feature | Organization  | Product owner | Producer / Consumer | Notes | Implementation URL | 
-| ------------- | ------------- | ------------- | -------------  |------------- | ------------- |
+| Feature | Organization  | Product owner | Producer / Consumer | Notes |
+| ------------- | ------------- | ------------- | -------------  |------------- |
 
 --->
