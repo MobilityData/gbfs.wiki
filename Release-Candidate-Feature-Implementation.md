@@ -1,5 +1,6 @@
 <details>
   <summary>This page has been archived</summary>
+
 As described in the [GBFS governance](https://github.com/NABSA/gbfs#governance--overview-of-the-change-process),
 when changes are made to the specification, the changes are placed into Release Candidate (RC) status. The changes remain in RC status pending implementation.
 * **Implementation requirements are that at least 1 producer and 1 consumer implement the changes.**
