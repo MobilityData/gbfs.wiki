@@ -1,3 +1,6 @@
+<details>
+  <summary>This page has been archived</summary>
+
 👋 &nbsp; [MobilityData](https://mobilitydata.org/) created this space for you to share your big picture plans and to see ours.
 ## Get Involved
 This road map has been developed based on feedback we have received from the GBFS community and shared mobility industry. If there are features or changes that you think should be part of this roadmap we'd like to hear about them.
@@ -80,4 +83,6 @@ Planned improvements to the GBFS specification. After major extensions in 2020 a
 | 2022 Q1 | MobilityData | MobilityData will identify existing resources, gaps in the resources, and the most appropriate home for each resource.| ✅ &nbsp;*completed*|
 | 2022 Q1/Q2 | MobilityData | MobilityData will create workplans for individual documentation improvement projects.| *in progress* |
 
+</details>
 
+**The Project Roadmap is now available on [gbfs.org](https://gbfs.org/roadmap/)**.
