@@ -1,3 +1,6 @@
+<details>
+  <summary>This page has been archived</summary>
+
 * [v1.0](https://github.com/NABSA/gbfs/blob/v1.0/gbfs.md)
   * 2019 December 20 - GBFS copyright [transfered to NABSA](https://github.com/NABSA/gbfs/commit/b1260b9c59eeff810a62e0aedc72ce1d4fb8f3ab)
   * 2015 November 05 - GBFS V1.0 Adopted by NABSA board - [Original draft spec in a Google doc](https://docs.google.com/document/d/1BQPZCKpem4-n6lUQDD4Mi8E5hNZ0-lhY62IVtWuyhec/edit#heading=h.ic7i1m4gcev7) (reference only)
@@ -79,3 +82,7 @@
   * [#470](https://github.com/MobilityData/gbfs/pull/470) - Add description to vehicle_types
   * [#474](https://github.com/MobilityData/gbfs/pull/474) - Require lowercase enums
   * [#481](https://github.com/MobilityData/gbfs/pull/481) - Geofencing refactor
+
+</details>
+
+**The Version History is now available on the [Github Releases page](https://github.com/MobilityData/gbfs/releases).**
