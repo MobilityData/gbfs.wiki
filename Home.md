@@ -1,7 +1,7 @@
 Welcome!
 
 This wiki currently covers: 
-* [Complete Version History](https://github.com/NABSA/gbfs/wiki/Complete-Version-History)
+* [Complete Version History](https://github.com/MobilityData/gbfs/releases)
 * [Extensions outside of the specification](https://gbfs.org/specification/#extensions-outside-of-the-specification)
 * [Project Roadmap](https://gbfs.org/roadmap/)
 * [Release Candidate Feature Implementation](https://gbfs.org/specification/#implementation-status)
